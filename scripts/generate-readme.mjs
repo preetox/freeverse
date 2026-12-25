@@ -365,9 +365,9 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [SECURITY.md](./SECURITY.md) for de
 ## FAQ
 
 <details>
-<summary><strong>Where is the web application source code?</strong></summary>
+<summary><strong>How is FREEVERSE maintained?</strong></summary>
 
-This public repository hosts the **open-source FREEVERSE resource catalog, canonical taxonomy, generated documentation, branding assets, and contribution workflows**. The hosted website application source code is maintained separately in a private repository.
+This directory is maintained openly by curators and community contributors. Every listed resource is linked directly to its official website with clear pricing classifications and documented free-tier limits.
 </details>
 
 <details>

@@ -2,7 +2,7 @@
 
 > Free university lectures, interactive coding curricula, documentation hubs, open textbooks, research archives, and student benefits.
 
-[← Back to main FREEVERSE directory](../../README.md) · **15 verified resources** · Last updated: `2026-06-16`
+[← Back to main FREEVERSE directory](../../README.md) · **16 verified resources** · Last updated: `2026-06-16`
 
 ### Courses (1)
 
@@ -18,17 +18,18 @@ Step-by-step guides and hands-on walkthroughs.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Roadmap.sh](https://roadmap.sh) | Open Source | Community-driven interactive visual roadmaps, guides, and projects for tech careers. | Core roadmaps and guides are free; optional account tracks progress. | Yes (MIT) | 2026-06-16 |
 | [Full Stack Open](https://fullstackopen.com/en/) | Completely Free | University of Helsinki's free modern web dev course covering React, Node, GraphQL, TS & Docker. | 100% free university-level open course with free certificate upon completion. | Yes (CC-BY-NC-SA 3.0) | 2026-06-16 |
 | [Missing Semester (MIT)](https://missing.csail.mit.edu) | Completely Free | Free MIT course teaching the shell, Git, Vim, debugging, and command-line mastery. | Free public lecture videos and written notes with no login. | Yes (CC BY-NC-SA 4.0) | 2026-06-16 |
+| [Roadmap.sh](https://roadmap.sh) | Open Source | Community-driven interactive visual roadmaps, guides, and projects for tech careers. | Core roadmaps and guides are free; optional account tracks progress. | Yes (MIT) | 2026-06-16 |
 
-### Documentation (1)
+### Documentation (2)
 
 Authoritative developer and science references.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [MDN Web Docs](https://developer.mozilla.org) | Open Source | The gold-standard open documentation for HTML, CSS, JavaScript, and Web APIs. | Free core docs and tutorials; optional MDN Plus adds bookmarks/offline extras. | Yes (CC-BY-SA 2.5) | 2026-06-15 |
+| [Wikipedia](https://www.wikipedia.org) | Completely Free | Free, ad-free, volunteer-edited encyclopedia in over 300 languages. | 100% free public nonprofit knowledge base. | No | 2026-06-16 |
 
 ### Programming Education (1)
 

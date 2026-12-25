@@ -215,5 +215,33 @@
       { "id": "sub-os-net", "slug": "networking", "name": "Networking & Tunnels", "description": "Zero-config VPN meshes, DNS blockers, and network analyzers." },
       { "id": "sub-os-homelab", "slug": "self-hosted-suites", "name": "Self-Hosted Suites", "description": "Open-source replacements for cloud storage, photos, and media." }
     ]
+  },
+  {
+    "id": "cat-writing",
+    "slug": "writing-publishing",
+    "name": "Writing & Publishing",
+    "description": "Free writing editors, grammar checkers, Markdown publishers, static blogs, zines, and independent publishing tools.",
+    "icon": "book-open",
+    "order": 12,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-wp-editors", "slug": "writing-editors", "name": "Writing Editors", "description": "Distraction-free prose, screenplay, and novel editors." },
+      { "id": "sub-wp-proof", "slug": "grammar-style", "name": "Grammar & Proofreading", "description": "Open-source style, spelling, and clarity checkers." },
+      { "id": "sub-wp-pub", "slug": "publishing-platforms", "name": "Publishing Platforms", "description": "Independent blogs, newsletters, and documentation publishers." }
+    ]
+  },
+  {
+    "id": "cat-nocode",
+    "slug": "no-code-automation",
+    "name": "No-Code & Data Tools",
+    "description": "Open-source databases with visual UIs, form builders, dashboards, scrapers, and internal tool builders.",
+    "icon": "layers",
+    "order": 13,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-nc-forms", "slug": "forms-surveys", "name": "Forms & Surveys", "description": "Privacy-friendly open-source form and poll builders." },
+      { "id": "sub-nc-bi", "slug": "dashboards-bi", "name": "Dashboards & BI", "description": "Visual analytics, SQL notebooks, and chart builders." },
+      { "id": "sub-nc-tables", "slug": "visual-databases", "name": "Visual Databases", "description": "Open-source Airtable alternatives and spreadsheet apps." }
+    ]
   }
 ]
