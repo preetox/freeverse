@@ -1,0 +1,178 @@
+[
+  {
+    "id": "col-build-website",
+    "slug": "build-and-host-a-website",
+    "title": "Build & Host a Website for $0",
+    "description": "Everything needed to design, code, add a PostgreSQL database, authenticate users, monitor errors, and deploy a production site without paying a cent.",
+    "useCase": "Full-stack web launch",
+    "audience": "Developers & Makers",
+    "icon": "globe",
+    "resourceSlugs": ["vs-code", "nextjs", "tailwindcss", "supabase", "cloudflare-pages", "resend", "umami", "lucide-icons"],
+    "featured": true
+  },
+  {
+    "id": "col-student-pack",
+    "slug": "student-essentials",
+    "title": "Student Essentials",
+    "description": "Verified free education platforms, open textbooks, developer packs, note-taking tools, and scientific calculators built for learners.",
+    "useCase": "Studying & career building",
+    "audience": "Students",
+    "icon": "graduation-cap",
+    "resourceSlugs": ["github-education", "mit-ocw", "freecodecamp", "the-odin-project", "cs50", "obsidian", "zotero", "desmos", "anki"],
+    "featured": true
+  },
+  {
+    "id": "col-creator-kit",
+    "slug": "creator-essentials",
+    "title": "Creator Essentials",
+    "description": "Zero-cost replacements for expensive creative suites: photo editing, vector art, UI design, video editing, 3D modeling, fonts, and royalty-free stock.",
+    "useCase": "Design, video & publishing",
+    "audience": "Designers & Creators",
+    "icon": "palette",
+    "resourceSlugs": ["photopea", "inkscape", "penpot", "davinci-resolve", "blender", "obs-studio", "google-fonts", "unsplash", "lucide-icons", "excalidraw"],
+    "featured": true
+  },
+  {
+    "id": "col-oss-spotlight",
+    "slug": "open-source-spotlight",
+    "title": "Open Source Spotlight",
+    "description": "Community-owned software with inspectable code, strong licenses, and zero vendor lock-in.",
+    "useCase": "Self-hosting & digital independence",
+    "audience": "Everyone",
+    "icon": "git-branch",
+    "resourceSlugs": ["supabase", "bitwarden", "blender", "inkscape", "obs-studio", "stirling-pdf", "n8n", "ollama", "bruno", "openstreetmap"],
+    "featured": true
+  },
+  {
+    "id": "col-dev-essentials",
+    "slug": "developer-essentials",
+    "title": "Developer Essentials",
+    "description": "The core daily stack for shipping reliable software: editor, API client, docs, diagrams, containers, and auth.",
+    "useCase": "Daily software engineering",
+    "audience": "Developers",
+    "icon": "terminal",
+    "resourceSlugs": ["vs-code", "bruno", "devdocs", "excalidraw", "supabase", "neon", "cloudflare-workers", "github-actions", "sentry"],
+    "featured": true
+  },
+  {
+    "id": "col-privacy-kit",
+    "slug": "privacy-starter-kit",
+    "title": "Privacy & Security Kit",
+    "description": "Practical, audited, open-source tools to lock down passwords, block trackers, encrypt files, and browse safely.",
+    "useCase": "Everyday digital safety",
+    "audience": "Everyone",
+    "icon": "shield",
+    "resourceSlugs": ["bitwarden", "ublock-origin", "mullvad-browser", "localsend", "syncthing", "privacy-guides", "have-i-been-pwned"],
+    "featured": false
+  },
+  {
+    "id": "col-free-ai",
+    "slug": "free-ai-stack",
+    "title": "Free AI Stack",
+    "description": "Run open-weight models locally, tap generous free inference APIs, transcribe audio privately, and automate workflows.",
+    "useCase": "AI experimentation & apps",
+    "audience": "Builders & Researchers",
+    "icon": "sparkles",
+    "resourceSlugs": ["ollama", "hugging-face", "groq", "openrouter", "whisper", "n8n", "notebooklm", "perplexity"],
+    "featured": true
+  },
+  {
+    "id": "col-hidden-internet",
+    "slug": "hidden-internet-gems",
+    "title": "Hidden Internet Gems",
+    "description": "Quiet, wonderfully crafted websites with no popups, no paywalls, and surprisingly high utility.",
+    "useCase": "Serendipitous discovery",
+    "audience": "Curious Minds",
+    "icon": "compass",
+    "resourceSlugs": ["open-meteo", "devdocs", "cobalt", "squoosh", "stirling-pdf", "internet-archive", "project-gutenberg", "radio-garden", "standard-ebooks"],
+    "featured": true
+  },
+  {
+    "id": "col-startup-zero",
+    "slug": "launch-a-startup-zero-budget",
+    "title": "Launch a Startup With $0 Budget",
+    "description": "From validating your idea to hosting, analytics, email, scheduling, and project management without early SaaS burn.",
+    "useCase": "Startup launch",
+    "audience": "Founders",
+    "icon": "briefcase",
+    "resourceSlugs": ["yc-startup-library", "cloudflare-pages", "supabase", "resend", "umami", "cal-com", "plane", "buttondown"],
+    "featured": true
+  },
+  {
+    "id": "col-video-podcast",
+    "slug": "video-and-podcast-studio",
+    "title": "Create Videos & Podcasts Free",
+    "description": "Record, edit, grade, transcribe, clean audio, and add CC0 sound effects without watermarks or monthly subscriptions.",
+    "useCase": "Video & podcast production",
+    "audience": "Creators & Podcasters",
+    "icon": "film",
+    "resourceSlugs": ["obs-studio", "davinci-resolve", "kdenlive", "audacity", "whisper", "freesound", "pexels"],
+    "featured": false
+  },
+  {
+    "id": "col-self-host-cloud",
+    "slug": "run-your-own-cloud",
+    "title": "Run Your Own Cloud Infrastructure",
+    "description": "Replace proprietary cloud drives, photo backups, VPNs, and PaaS bills with audited open-source self-hosted software.",
+    "useCase": "Homelab & self-hosting",
+    "audience": "Engineers & Enthusiasts",
+    "icon": "terminal",
+    "resourceSlugs": ["coolify", "nextcloud", "immich", "tailscale", "uptime-kuma", "docker-engine", "proxmox"],
+    "featured": false
+  },
+  {
+    "id": "col-automate-work",
+    "slug": "automate-repetitive-work",
+    "title": "Automate Repetitive Work",
+    "description": "Connect APIs, spreadsheets, webhooks, PDFs, and AI agents using open-source workflow engines.",
+    "useCase": "Workflow automation",
+    "audience": "Operators & Developers",
+    "icon": "layers",
+    "resourceSlugs": ["n8n", "activepieces", "github-actions", "stirling-pdf", "obsidian", "squoosh"],
+    "featured": false
+  },
+  {
+    "id": "col-publish-books",
+    "slug": "write-and-publish-books",
+    "title": "Write & Publish Books Free",
+    "description": "Draft manuscripts, typeset print-ready EPUB/PDFs, manage bibliographies, and publish open-access writing.",
+    "useCase": "Writing & publishing",
+    "audience": "Authors & Researchers",
+    "icon": "book-open",
+    "resourceSlugs": ["obsidian", "libreoffice", "zotero", "calibre", "typst", "standard-ebooks", "buttondown"],
+    "featured": false
+  },
+  {
+    "id": "col-android-dev",
+    "slug": "build-mobile-and-android-apps",
+    "title": "Build Android & Mobile Apps",
+    "description": "Official free IDEs, cross-platform SDKs, open-source backends, and crash monitoring for shipping mobile apps.",
+    "useCase": "Mobile development",
+    "audience": "Mobile Developers",
+    "icon": "code",
+    "resourceSlugs": ["android-studio", "flutter", "supabase", "appwrite", "sentry", "lucide-icons", "penpot"],
+    "featured": false
+  },
+  {
+    "id": "col-open-science",
+    "slug": "open-science-and-datasets",
+    "title": "Open Science & Public Datasets",
+    "description": "Peer-reviewed open journals, government datasets, space archives, and reproducible computing notebooks.",
+    "useCase": "Scientific research",
+    "audience": "Researchers & Students",
+    "icon": "graduation-cap",
+    "resourceSlugs": ["arxiv", "data-gov", "doaj", "kaggle-datasets", "jupyterlab", "zotero", "nasa-open-apis"],
+    "featured": false
+  },
+  {
+    "id": "col-ecommerce-free",
+    "slug": "build-an-online-store",
+    "title": "Build an Online Store Open Source",
+    "description": "Commission-free e-commerce engines, design assets, analytics, and transactional email to launch a storefront.",
+    "useCase": "E-commerce launch",
+    "audience": "Merchants & Builders",
+    "icon": "briefcase",
+    "resourceSlugs": ["medusa", "supabase", "cloudflare-pages", "umami", "resend", "unsplash", "photopea"],
+    "featured": false
+  }
+]

@@ -1,0 +1,41 @@
+name: Resource Submission
+description: Suggest a genuinely free, legitimate resource for FREEVERSE
+title: "[Resource]: "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g. Penpot
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing Classification
+      options:
+        - Completely Free
+        - Open Source
+        - Free Tier
+        - Freemium
+        - Free for Students
+        - Public Domain
+        - Community Access
+        - Free Trial (not permanently free)
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Free-Tier Limits & Notes
+      placeholder: Document exact usage caps, account requirements, and license.
+    validations:
+      required: true

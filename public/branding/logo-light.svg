@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160" fill="none" role="img" aria-labelledby="title-ll">
+  <title id="title-ll">FREEVERSE Logo (Light Theme)</title>
+  <rect x="8" y="8" width="144" height="144" rx="34" fill="#FBF8F3" stroke="#141413" stroke-opacity="0.1" stroke-width="2"/>
+  <g transform="translate(18 17) scale(0.242)">
+    <g stroke="#141413" stroke-width="14" stroke-linecap="round">
+      <line x1="94" y1="120" x2="122" y2="146"/>
+      <line x1="62" y1="168" x2="104" y2="184"/>
+      <line x1="72" y1="224" x2="104" y2="216"/>
+    </g>
+    <g transform="translate(362 178) rotate(12)">
+      <path d="M-24 22 L-16 -36 C-15 -47 22 -47 24 -36 L30 22 Z" fill="#FBF8F3" stroke="#141413" stroke-width="11" stroke-linejoin="round"/>
+      <ellipse cx="4" cy="-35" rx="20" ry="9" fill="#FBF8F3" stroke="#141413" stroke-width="10"/>
+    </g>
+    <g transform="translate(412 246) rotate(36)">
+      <path d="M-9 58 L-9 -12 C-20 -18 -24 -34 -16 -46 C-12 -52 -4 -52 -2 -45 L-5 -32 C-6 -28 6 -28 5 -32 L2 -45 C4 -52 12 -52 16 -46 C24 -34 20 -18 9 -12 L9 58 Z" fill="#141413"/>
+    </g>
+    <g transform="translate(356 232) rotate(-14)">
+      <rect x="-34" y="-34" width="68" height="68" rx="16" fill="#FBF8F3" stroke="#141413" stroke-width="11"/>
+      <path d="M-12 -10 L-22 0 L-12 10" stroke="#141413" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 -10 L22 0 L12 10" stroke="#141413" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="5" y1="-15" x2="-5" y2="15" stroke="#E59A24" stroke-width="7.5" stroke-linecap="round"/>
+    </g>
+    <path d="M276 266 C284 226 350 220 398 250 C432 272 442 324 426 368 C412 404 366 414 316 402 L276 376 Z" fill="#141413"/>
+    <path d="M262 316 C272 252 346 238 408 268 C416 272 418 282 410 286 C356 264 300 282 288 332 Z" fill="#FBF8F3"/>
+    <circle cx="386" cy="336" r="11" fill="#FBF8F3"/>
+    <path d="M148 168 C154 128 172 104 188 102 C204 100 220 124 232 140 C250 130 274 114 292 114 C310 114 322 144 326 184 C330 218 320 250 302 276 C314 302 314 338 308 368 C318 386 334 402 328 416 C320 434 282 436 264 422 C252 412 246 398 242 388 C222 384 202 384 186 394 C174 410 154 428 134 424 C118 420 118 400 132 386 C142 374 150 364 150 348 C132 326 124 294 128 256 C132 222 140 192 148 168 Z" fill="#141413"/>
+    <ellipse cx="182" cy="212" rx="14.5" ry="25" transform="rotate(-11 182 212)" fill="#FBF8F3"/>
+    <ellipse cx="234" cy="204" rx="15" ry="26" transform="rotate(-9 234 204)" fill="#FBF8F3"/>
+    <path d="M98 258 C126 248 166 254 198 276 C228 256 268 252 294 268 L280 356 C252 342 216 346 188 370 C158 352 122 348 92 362 Z" fill="#141413" stroke="#141413" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M108 268 C134 260 166 266 192 288 L184 356 C158 340 128 338 102 350 Z" fill="#FBF8F3"/>
+    <path d="M198 288 C224 270 256 266 284 276 L272 346 C246 334 218 336 192 356 Z" fill="#FBF8F3"/>
+    <path d="M214 278 L234 275 L230 314 L221 305 L210 316 Z" fill="#141413"/>
+    <path d="M248 296 C250 309 253 312 266 314 C253 316 250 319 248 332 C246 319 243 316 230 314 C243 312 246 309 248 296 Z" fill="#E59A24"/>
+    <ellipse cx="106" cy="340" rx="28" ry="26" fill="#141413"/>
+    <ellipse cx="268" cy="336" rx="34" ry="30" fill="#141413"/>
+  </g>
+  <text x="184" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="72" font-weight="800" letter-spacing="-2.5" fill="#141413">FREEVERSE</text>
+  <path d="M622 36 C624 46 626 48 636 50 C626 52 624 54 622 64 C620 54 618 52 608 50 C618 48 620 46 622 36 Z" fill="#E59A24"/>
+  <text x="186" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="500" letter-spacing="0.2" fill="#5E5B53">The internet has more to offer. Find it.</text>
+</svg>

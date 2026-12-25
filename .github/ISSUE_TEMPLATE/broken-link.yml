@@ -1,0 +1,18 @@
+name: Broken Link or Pricing Change
+description: Report a dead URL, discontinued service, or changed free-tier limits
+title: "[Verification]: "
+labels: ["verification"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Resource Name or URL on FREEVERSE
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What changed?
+      placeholder: Include the new official URL, HTTP status, or updated pricing limits.
+    validations:
+      required: true

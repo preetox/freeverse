@@ -1,0 +1,219 @@
+[
+  {
+    "id": "cat-ai",
+    "slug": "ai",
+    "name": "AI & Artificial Intelligence",
+    "description": "Free AI assistants, coding copilots, local LLM runners, open-source models, free inference APIs, image, voice, and automation tools.",
+    "icon": "sparkles",
+    "order": 1,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-ai-chat", "slug": "ai-chat", "name": "AI Chat", "description": "Conversational assistants with ongoing free access or local execution." },
+      { "id": "sub-ai-coding", "slug": "ai-coding", "name": "AI Coding", "description": "Coding assistants, autocomplete tools, and open-source IDE agents." },
+      { "id": "sub-ai-image", "slug": "ai-image-generation", "name": "AI Image Generation", "description": "Open-weight and free-tier image creation and editing tools." },
+      { "id": "sub-ai-video", "slug": "ai-video-generation", "name": "AI Video Generation", "description": "Video synthesis, captioning, and AI-assisted editing tools." },
+      { "id": "sub-ai-voice", "slug": "ai-voice", "name": "AI Voice", "description": "Speech-to-text, text-to-speech, and local transcription models." },
+      { "id": "sub-ai-music", "slug": "ai-music", "name": "AI Music", "description": "Open-source audio generation and music assistance tools." },
+      { "id": "sub-ai-research", "slug": "ai-research", "name": "AI Research", "description": "Grounded research assistants, paper search, and synthesis tools." },
+      { "id": "sub-ai-automation", "slug": "ai-automation", "name": "AI Automation", "description": "Workflow builders that connect LLMs to tools and data." },
+      { "id": "sub-ai-agents", "slug": "ai-agents", "name": "AI Agents", "description": "Open-source agent frameworks and orchestration SDKs." },
+      { "id": "sub-ai-models", "slug": "open-source-models", "name": "Open-Source Models", "description": "Model hubs, local runners, and open-weight AI ecosystems." },
+      { "id": "sub-ai-apis", "slug": "free-ai-apis", "name": "Free AI APIs", "description": "Inference endpoints with generous free tiers for builders." }
+    ]
+  },
+  {
+    "id": "cat-dev",
+    "slug": "development",
+    "name": "Development",
+    "description": "Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frameworks, CI/CD, auth, monitoring, and developer utilities.",
+    "icon": "code",
+    "order": 2,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-dev-hosting", "slug": "hosting", "name": "Hosting", "description": "Static sites, edge functions, and full-stack app hosting." },
+      { "id": "sub-dev-cloud", "slug": "cloud-platforms", "name": "Cloud Platforms", "description": "Always-free cloud tiers and serverless platforms." },
+      { "id": "sub-dev-db", "slug": "databases", "name": "Databases", "description": "Serverless PostgreSQL, SQLite, document, and vector databases." },
+      { "id": "sub-dev-apis", "slug": "apis", "name": "APIs", "description": "Public REST/GraphQL APIs for weather, geocoding, finance, and data." },
+      { "id": "sub-dev-backend", "slug": "backend-services", "name": "Backend Services", "description": "Open-source BaaS platforms for auth, storage, and real-time data." },
+      { "id": "sub-dev-frontend", "slug": "frontend-tools", "name": "Frontend Tools", "description": "UI libraries, CSS frameworks, and browser inspection tools." },
+      { "id": "sub-dev-editors", "slug": "code-editors", "name": "Code Editors", "description": "Lightweight, extensible editors for every language." },
+      { "id": "sub-dev-ides", "slug": "ides", "name": "IDEs", "description": "Full-featured integrated development environments." },
+      { "id": "sub-dev-libs", "slug": "libraries", "name": "Libraries", "description": "Battle-tested open-source packages and runtimes." },
+      { "id": "sub-dev-frameworks", "slug": "frameworks", "name": "Frameworks", "description": "Modern web, mobile, and backend application frameworks." },
+      { "id": "sub-dev-devops", "slug": "devops", "name": "DevOps", "description": "Containers, orchestration, and infrastructure utilities." },
+      { "id": "sub-dev-cicd", "slug": "ci-cd", "name": "CI/CD", "description": "Automated builds, checks, and deployment pipelines." },
+      { "id": "sub-dev-auth", "slug": "authentication", "name": "Authentication", "description": "Identity, SSO, and user session management." },
+      { "id": "sub-dev-monitoring", "slug": "monitoring", "name": "Monitoring", "description": "Uptime tracking, logs, tracing, and error reporting." },
+      { "id": "sub-dev-testing", "slug": "testing", "name": "Testing", "description": "API clients, E2E browsers, and automated testing suites." },
+      { "id": "sub-dev-utils", "slug": "developer-utilities", "name": "Developer Utilities", "description": "Everyday encoders, regex testers, diagrammers, and CLIs." }
+    ]
+  },
+  {
+    "id": "cat-design",
+    "slug": "design-creative",
+    "name": "Design & Creative",
+    "description": "Open-source editors, fonts, SVG icons, illustrations, stock photography, video, UI kits, 3D software, and audio assets.",
+    "icon": "palette",
+    "order": 3,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-des-editors", "slug": "design-tools", "name": "Design & Image Editors", "description": "Free alternatives to Photoshop, Illustrator, and Figma." },
+      { "id": "sub-des-fonts", "slug": "fonts", "name": "Fonts", "description": "Open-licensed typography libraries for web and print." },
+      { "id": "sub-des-icons", "slug": "icons", "name": "Icons", "description": "Crisp open-source SVG icon sets." },
+      { "id": "sub-des-illustrations", "slug": "illustrations", "name": "Illustrations", "description": "Customizable vector artwork and open doodle packs." },
+      { "id": "sub-des-photos", "slug": "stock-photos", "name": "Stock Photos", "description": "High-resolution royalty-free photography." },
+      { "id": "sub-des-videos", "slug": "stock-videos", "name": "Stock Videos", "description": "Free footage and motion backgrounds." },
+      { "id": "sub-des-uikits", "slug": "ui-kits", "name": "UI Kits", "description": "Accessible component systems and wireframing kits." },
+      { "id": "sub-des-figma", "slug": "figma-resources", "name": "Figma Resources", "description": "Community design files, tokens, and plugins." },
+      { "id": "sub-des-templates", "slug": "templates", "name": "Templates", "description": "Presentation, resume, and web starter templates." },
+      { "id": "sub-des-mockups", "slug": "mockups", "name": "Mockups", "description": "Device frames and product presentation mockups." },
+      { "id": "sub-des-3d", "slug": "3d-assets", "name": "3D & Assets", "description": "3D modeling suites, textures, HDRIs, and models." },
+      { "id": "sub-des-sfx", "slug": "sound-effects", "name": "Sound Effects", "description": "CC0 and open-licensed audio clips and Foley." },
+      { "id": "sub-des-music", "slug": "music", "name": "Music", "description": "Free-to-use background tracks and production DAWs." },
+      { "id": "sub-des-anim", "slug": "animation-assets", "name": "Animation Assets", "description": "Video editing, motion graphics, and Lottie tools." }
+    ]
+  },
+  {
+    "id": "cat-learning",
+    "slug": "learning",
+    "name": "Learning",
+    "description": "Free university lectures, interactive coding curricula, documentation hubs, open textbooks, research archives, and student benefits.",
+    "icon": "book-open",
+    "order": 4,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-lrn-courses", "slug": "courses", "name": "Courses", "description": "Structured online courses free to audit or complete." },
+      { "id": "sub-lrn-tutorials", "slug": "tutorials", "name": "Tutorials", "description": "Step-by-step guides and hands-on walkthroughs." },
+      { "id": "sub-lrn-docs", "slug": "documentation", "name": "Documentation", "description": "Authoritative developer and science references." },
+      { "id": "sub-lrn-prog", "slug": "programming-education", "name": "Programming Education", "description": "Full-stack bootcamps and CS paths at zero cost." },
+      { "id": "sub-lrn-uni", "slug": "university-lectures", "name": "University Lectures", "description": "OpenCourseWare and recorded university classes." },
+      { "id": "sub-lrn-ebooks", "slug": "e-books", "name": "E-Books", "description": "Open-licensed books and technical manuals." },
+      { "id": "sub-lrn-research", "slug": "research", "name": "Research", "description": "Open-access journals, preprints, and archives." },
+      { "id": "sub-lrn-practice", "slug": "practice-platforms", "name": "Practice Platforms", "description": "Interactive coding exercises and challenges." },
+      { "id": "sub-lrn-certs", "slug": "certifications", "name": "Certifications", "description": "Verified free certificates and skill badges." },
+      { "id": "sub-lrn-student", "slug": "student-benefits", "name": "Student Benefits", "description": "Verified perks and developer packs for students." }
+    ]
+  },
+  {
+    "id": "cat-productivity",
+    "slug": "productivity",
+    "name": "Productivity",
+    "description": "Local-first notes, open-source workspaces, task managers, PDF tools, file converters, cloud sync, and workflow automation.",
+    "icon": "layers",
+    "order": 5,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-prod-notes", "slug": "notes", "name": "Notes", "description": "Markdown editors, knowledge graphs, and wikis." },
+      { "id": "sub-prod-pm", "slug": "project-management", "name": "Project Management", "description": "Boards, roadmaps, and issue trackers." },
+      { "id": "sub-prod-tasks", "slug": "task-management", "name": "Task Management", "description": "Personal to-do lists and habit tracking." },
+      { "id": "sub-prod-auto", "slug": "automation", "name": "Automation", "description": "Self-hosted and free-tier workflow automation." },
+      { "id": "sub-prod-cal", "slug": "calendars", "name": "Calendars & Scheduling", "description": "Open-source booking links and time tools." },
+      { "id": "sub-prod-storage", "slug": "cloud-storage", "name": "Cloud Storage", "description": "Encrypted syncing, sharing, and cloud drives." },
+      { "id": "sub-prod-pdf", "slug": "pdf-utilities", "name": "PDF Utilities", "description": "Merge, split, OCR, and edit PDFs privately." },
+      { "id": "sub-prod-writing", "slug": "writing", "name": "Writing & Office", "description": "Document suites, spreadsheets, and grammar helpers." },
+      { "id": "sub-prod-collab", "slug": "collaboration", "name": "Collaboration", "description": "Whiteboards, messaging, and team video calls." },
+      { "id": "sub-prod-convert", "slug": "file-conversion", "name": "File Conversion", "description": "Fast local and browser-based format converters." }
+    ]
+  },
+  {
+    "id": "cat-media",
+    "slug": "media-entertainment",
+    "name": "Media & Entertainment",
+    "description": "Public-domain books, legally free cinema archives, open-source games, Creative Commons music, and creative communities.",
+    "icon": "film",
+    "order": 6,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-med-games", "slug": "games", "name": "Games", "description": "Free indie hubs and browser games." },
+      { "id": "sub-med-ossgames", "slug": "open-source-games", "name": "Open-Source Games", "description": "Community-built, ad-free open-source games." },
+      { "id": "sub-med-books", "slug": "public-domain-books", "name": "Public-Domain Books", "description": "Classic literature, audiobooks, and historic texts." },
+      { "id": "sub-med-films", "slug": "free-films", "name": "Legally Free Films", "description": "Restored classics, documentaries, and archives." },
+      { "id": "sub-med-music", "slug": "free-music", "name": "Free Music", "description": "Open radio, netlabels, and CC-licensed catalogs." },
+      { "id": "sub-med-podcasts", "slug": "podcasts", "name": "Podcasts", "description": "Open podcast players and public directories." },
+      { "id": "sub-med-community", "slug": "creative-communities", "name": "Creative Communities", "description": "Forums and hubs for makers, writers, and artists." }
+    ]
+  },
+  {
+    "id": "cat-business",
+    "slug": "business",
+    "name": "Business",
+    "description": "Privacy-friendly analytics, SEO tools, newsletters, website builders, e-commerce engines, and startup essentials.",
+    "icon": "briefcase",
+    "order": 7,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-biz-seo", "slug": "seo", "name": "SEO", "description": "Search indexing, structured data, and site audits." },
+      { "id": "sub-biz-analytics", "slug": "analytics", "name": "Analytics", "description": "Cookieless, privacy-first web and product analytics." },
+      { "id": "sub-biz-marketing", "slug": "marketing", "name": "Marketing", "description": "Social scheduling, landing tools, and research." },
+      { "id": "sub-biz-email", "slug": "email-tools", "name": "Email Tools", "description": "Transactional email APIs and newsletter platforms." },
+      { "id": "sub-biz-builders", "slug": "website-builders", "name": "Website Builders", "description": "Static site generators and visual web builders." },
+      { "id": "sub-biz-ecom", "slug": "e-commerce", "name": "E-Commerce", "description": "Open-source storefronts and checkout tools." },
+      { "id": "sub-biz-templates", "slug": "business-templates", "name": "Business Templates", "description": "Open legal checklists, invoices, and pitch decks." },
+      { "id": "sub-biz-startup", "slug": "startup-resources", "name": "Startup Resources", "description": "Playbooks, calculators, and founder communities." }
+    ]
+  },
+  {
+    "id": "cat-security",
+    "slug": "privacy-security",
+    "name": "Privacy & Security",
+    "description": "Audited password managers, hardened browsers, encryption utilities, security testing tools, and privacy education.",
+    "icon": "shield",
+    "order": 8,
+    "featured": true,
+    "subcategories": [
+      { "id": "sub-sec-pass", "slug": "password-managers", "name": "Password Managers", "description": "Zero-knowledge vaults and open-source passkey managers." },
+      { "id": "sub-sec-browsers", "slug": "privacy-browsers", "name": "Privacy Browsers", "description": "Hardened browsers and ad/tracker blockers." },
+      { "id": "sub-sec-enc", "slug": "encryption", "name": "Encryption", "description": "File encryption, secure file transfer, and PGP." },
+      { "id": "sub-sec-oss", "slug": "open-source-security", "name": "Open-Source Security", "description": "Auditing, secrets scanning, and firewall tools." },
+      { "id": "sub-sec-edu", "slug": "privacy-education", "name": "Privacy Education", "description": "Guides to staying safe and private online." },
+      { "id": "sub-sec-test", "slug": "security-testing", "name": "Security Testing", "description": "Authorized penetration testing and defense suites." }
+    ]
+  },
+  {
+    "id": "cat-everyday",
+    "slug": "everyday-internet",
+    "name": "Everyday Internet",
+    "description": "Clever utilities, open maps, calculators, public archives, accessibility helpers, and genuine hidden internet gems.",
+    "icon": "compass",
+    "order": 9,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-ev-useful", "slug": "useful-websites", "name": "Useful Websites", "description": "Practical single-purpose tools with zero bloat." },
+      { "id": "sub-ev-calc", "slug": "calculators", "name": "Calculators", "description": "Math, graphing, finance, and unit calculators." },
+      { "id": "sub-ev-research", "slug": "research-tools", "name": "Research Tools", "description": "Fact-checking, archives, and reference libraries." },
+      { "id": "sub-ev-maps", "slug": "maps", "name": "Maps", "description": "Open mapping data, routing, and geospatial tools." },
+      { "id": "sub-ev-a11y", "slug": "accessibility", "name": "Accessibility", "description": "Contrast checkers, screen readers, and inclusive tools." },
+      { "id": "sub-ev-gov", "slug": "government-resources", "name": "Government & Public Data", "description": "Open datasets, civic portals, and public libraries." },
+      { "id": "sub-ev-utils", "slug": "internet-utilities", "name": "Internet Utilities", "description": "Speed tests, DNS checkers, and archive helpers." },
+      { "id": "sub-ev-gems", "slug": "other-discoveries", "name": "Hidden Discoveries", "description": "Delightful, unexpected corners of the open web." }
+    ]
+  },
+  {
+    "id": "cat-science",
+    "slug": "science-research",
+    "name": "Science & Research",
+    "description": "Open-access journals, public datasets, space & climate archives, reference management, and computational science notebooks.",
+    "icon": "graduation-cap",
+    "order": 10,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-sci-datasets", "slug": "datasets", "name": "Public Datasets", "description": "Free structured datasets for research, ML, and journalism." },
+      { "id": "sub-sci-journals", "slug": "open-journals", "name": "Open-Access Journals", "description": "Peer-reviewed scientific papers free to read without paywalls." },
+      { "id": "sub-sci-tools", "slug": "scientific-tools", "name": "Scientific Computing", "description": "Notebooks, CAS tools, statistics, and simulation software." }
+    ]
+  },
+  {
+    "id": "cat-os",
+    "slug": "self-hosted-os",
+    "name": "OS, Networking & Self-Hosted",
+    "description": "Free Linux & BSD operating systems, home-server suites, networking tools, VPN meshes, and self-hosted cloud replacements.",
+    "icon": "terminal",
+    "order": 11,
+    "featured": false,
+    "subcategories": [
+      { "id": "sub-os-distros", "slug": "operating-systems", "name": "Operating Systems", "description": "Free, privacy-respecting desktop and server operating systems." },
+      { "id": "sub-os-net", "slug": "networking", "name": "Networking & Tunnels", "description": "Zero-config VPN meshes, DNS blockers, and network analyzers." },
+      { "id": "sub-os-homelab", "slug": "self-hosted-suites", "name": "Self-Hosted Suites", "description": "Open-source replacements for cloud storage, photos, and media." }
+    ]
+  }
+]

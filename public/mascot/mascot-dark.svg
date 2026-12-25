@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-labelledby="title-md">
+  <title id="title-md">FREEVERSE Coding Cat Mascot (Dark Theme)</title>
+  <g stroke="#F4EFE6" stroke-width="14" stroke-linecap="round">
+    <line x1="94" y1="120" x2="122" y2="146"/>
+    <line x1="62" y1="168" x2="104" y2="184"/>
+    <line x1="72" y1="224" x2="104" y2="216"/>
+  </g>
+  <ellipse cx="248" cy="436" rx="116" ry="12" fill="#000000" fill-opacity="0.35"/>
+  <g transform="translate(362 178) rotate(12)">
+    <path d="M-24 22 L-16 -36 C-15 -47 22 -47 24 -36 L30 22 Z" fill="#1B1B19" stroke="#F4EFE6" stroke-width="11" stroke-linejoin="round"/>
+    <ellipse cx="4" cy="-35" rx="20" ry="9" fill="#1B1B19" stroke="#F4EFE6" stroke-width="10"/>
+    <path d="M-6 -35 C-2 -38 8 -38 11 -34 C13 -31 6 -29 2 -32" stroke="#F4EFE6" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(412 246) rotate(36)">
+    <path d="M-9 58 L-9 -12 C-20 -18 -24 -34 -16 -46 C-12 -52 -4 -52 -2 -45 L-5 -32 C-6 -28 6 -28 5 -32 L2 -45 C4 -52 12 -52 16 -46 C24 -34 20 -18 9 -12 L9 58 Z" fill="#F4EFE6"/>
+  </g>
+  <g transform="translate(356 232) rotate(-14)">
+    <rect x="-34" y="-34" width="68" height="68" rx="16" fill="#1B1B19" stroke="#F4EFE6" stroke-width="11"/>
+    <path d="M-12 -10 L-22 0 L-12 10" stroke="#F4EFE6" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 -10 L22 0 L12 10" stroke="#F4EFE6" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="5" y1="-15" x2="-5" y2="15" stroke="#F0A834" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M276 266 C284 226 350 220 398 250 C432 272 442 324 426 368 C412 404 366 414 316 402 L276 376 Z" fill="#F4EFE6"/>
+  <path d="M262 316 C272 252 346 238 408 268 C416 272 418 282 410 286 C356 264 300 282 288 332 Z" fill="#161614"/>
+  <path d="M272 372 C298 378 324 358 328 326 C332 292 318 266 296 260 C276 254 256 276 252 308" stroke="#161614" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <circle cx="386" cy="336" r="10.5" fill="#161614"/>
+  <path d="M148 168 C154 128 172 104 188 102 C204 100 220 124 232 140 C250 130 274 114 292 114 C310 114 322 144 326 184 C330 218 320 250 302 276 C314 302 314 338 308 368 C318 386 334 402 328 416 C320 434 282 436 264 422 C252 412 246 398 242 388 C222 384 202 384 186 394 C174 410 154 428 134 424 C118 420 118 400 132 386 C142 374 150 364 150 348 C132 326 124 294 128 256 C132 222 140 192 148 168 Z" fill="#F4EFE6"/>
+  <ellipse cx="182" cy="212" rx="14.5" ry="25" transform="rotate(-11 182 212)" fill="#161614"/>
+  <ellipse cx="234" cy="204" rx="15" ry="26" transform="rotate(-9 234 204)" fill="#161614"/>
+  <path d="M98 258 C126 248 166 254 198 276 C228 256 268 252 294 268 L280 356 C252 342 216 346 188 370 C158 352 122 348 92 362 Z" fill="#F4EFE6" stroke="#F4EFE6" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M108 268 C134 260 166 266 192 288 L184 356 C158 340 128 338 102 350 Z" fill="#181816"/>
+  <path d="M198 288 C224 270 256 266 284 276 L272 346 C246 334 218 336 192 356 Z" fill="#181816"/>
+  <path d="M195 288 L188 356" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M214 278 L234 275 L230 314 L221 305 L210 316 Z" fill="#F4EFE6"/>
+  <path d="M124 294 C142 290 158 294 174 304" stroke="#F4EFE6" stroke-opacity="0.22" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M120 312 C138 308 156 312 172 322" stroke="#F4EFE6" stroke-opacity="0.22" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M248 296 C250 309 253 312 266 314 C253 316 250 319 248 332 C246 319 243 316 230 314 C243 312 246 309 248 296 Z" fill="#F0A834"/>
+  <ellipse cx="106" cy="340" rx="28" ry="26" fill="#F4EFE6"/>
+  <ellipse cx="268" cy="336" rx="34" ry="30" fill="#F4EFE6"/>
+</svg>

@@ -1,0 +1,22 @@
+name: Catalog Validation & README Sync
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate taxonomy, resources & duplicates
+        run: node scripts/validate-data.mjs
+      - name: Audit catalog coverage & verification freshness
+        run: node scripts/verify-catalog.mjs
+      - name: Verify README & category index generation
+        run: node scripts/generate-readme.mjs
