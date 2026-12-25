@@ -10,9 +10,9 @@ Conversational assistants with ongoing free access or local execution.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [LibreChat](https://www.librechat.ai) | Open Source | Open-source unified chat workspace connecting free APIs, Ollama, and custom agents. | MIT-licensed self-hosted UI; API token costs depend on chosen provider. | Yes (MIT) | 2026-06-16 |
 | [LM Studio](https://lmstudio.ai) | Completely Free | Polished desktop app for discovering and running local open-weight LLMs with zero CLI. | Free for personal use on Windows, macOS (Apple Silicon), and Linux; hardware dependent. | No | 2026-06-16 |
 | [Open WebUI](https://openwebui.com) | Open Source | Self-hosted, ChatGPT-style interface for Ollama and any OpenAI-compatible API. | Free self-hosted web app (bring your own local model or API key). | Yes (BSD-3-Clause / Open WebUI License) | 2026-06-16 |
-| [LibreChat](https://www.librechat.ai) | Open Source | Open-source unified chat workspace connecting free APIs, Ollama, and custom agents. | MIT-licensed self-hosted UI; API token costs depend on chosen provider. | Yes (MIT) | 2026-06-16 |
 
 ### AI Coding (1)
 
@@ -86,8 +86,8 @@ Model hubs, local runners, and open-weight AI ecosystems.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Ollama](https://ollama.com) | Open Source | Run open-weight LLMs locally on macOS, Linux, and Windows with one command. | Unlimited local inference; limited only by your hardware RAM/VRAM. | Yes (MIT) | 2026-06-15 |
 | [Hugging Face](https://huggingface.co) | Free Tier | The open-source hub for AI models, datasets, interactive Spaces, and ML libraries. | Free unlimited public model & dataset hosting; free CPU Spaces with rate-limited Inference API credits. | Yes (Apache-2.0 (libraries); varies by model) | 2026-06-14 |
+| [Ollama](https://ollama.com) | Open Source | Run open-weight LLMs locally on macOS, Linux, and Windows with one command. | Unlimited local inference; limited only by your hardware RAM/VRAM. | Yes (MIT) | 2026-06-15 |
 | [vLLM](https://docs.vllm.ai) | Open Source | High-throughput open-source inference and serving engine for local LLMs. | Apache-2.0 open source; requires compatible GPU hardware. | Yes (Apache-2.0) | 2026-06-16 |
 
 ### Free AI APIs (3)

@@ -2,7 +2,7 @@
 
 > Local-first notes, open-source workspaces, task managers, PDF tools, file converters, cloud sync, and workflow automation.
 
-[← Back to main FREEVERSE directory](../../README.md) · **17 verified resources** · Last updated: `2026-06-16`
+[← Back to main FREEVERSE directory](../../README.md) · **19 verified resources** · Last updated: `2026-06-16`
 
 ### Notes (3)
 
@@ -10,9 +10,9 @@ Markdown editors, knowledge graphs, and wikis.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Obsidian](https://obsidian.md) | Freemium | Local-first Markdown knowledge base and note app with graph view and 1,800+ plugins. | Core app & all plugins are 100% free (even for work). Paid Sync/Publish add-ons are optional. | No | 2026-06-15 |
 | [AppFlowy](https://appflowy.io) | Open Source | Open-source Notion alternative with docs, kanban boards, databases, and self-hosting. | Open-source desktop & self-hosted versions are free; hosted cloud plans are optional. | Yes (AGPL-3.0) | 2026-06-12 |
 | [Logseq](https://logseq.com) | Open Source | Open-source privacy-first outliner and knowledge graph built on Markdown & Org files. | Completely free and open source for desktop and mobile. | Yes (AGPL-3.0) | 2026-06-11 |
+| [Obsidian](https://obsidian.md) | Freemium | Local-first Markdown knowledge base and note app with graph view and 1,800+ plugins. | Core app & all plugins are 100% free (even for work). Paid Sync/Publish add-ons are optional. | No | 2026-06-15 |
 
 ### Project Management (1)
 
@@ -69,9 +69,9 @@ Document suites, spreadsheets, and grammar helpers.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Calibre](https://calibre-ebook.com) | Open Source | Powerful open-source e-book library manager, converter, and DRM-free EPUB editor. | 100% free GPL-3.0 desktop suite. | Yes (GPL-3.0) | 2026-06-16 |
 | [LibreOffice](https://www.libreoffice.org) | Open Source | Complete open-source office suite for documents, spreadsheets, and slides. | 100% free and open source for home, school, and business. | Yes (MPL-2.0) | 2026-06-12 |
 | [Typst](https://typst.app) | Open Source | Modern, fast markup-based typesetting system rivaling LaTeX for papers, resumes, and books. | Apache-2.0 CLI compiler is unlimited & free; free web editor plan available. | Yes (Apache-2.0) | 2026-06-16 |
-| [Calibre](https://calibre-ebook.com) | Open Source | Powerful open-source e-book library manager, converter, and DRM-free EPUB editor. | 100% free GPL-3.0 desktop suite. | Yes (GPL-3.0) | 2026-06-16 |
 
 ### Collaboration (1)
 
@@ -81,12 +81,14 @@ Whiteboards, messaging, and team video calls.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Zulip](https://zulip.com) | Open Source | Open-source threaded team chat built for async engineering and open-source communities. | Free Cloud plan (10k searchable messages) and completely free unlimited self-hosting. | Yes (Apache-2.0) | 2026-06-11 |
 
-### File Conversion (3)
+### File Conversion (5)
 
 Fast local and browser-based format converters.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [LocalSend](https://localsend.org) | Open Source | Open-source cross-platform AirDrop replacement over your local Wi-Fi network. | 100% free with no file size caps. | Yes (Apache-2.0) | 2026-06-15 |
-| [Squoosh](https://squoosh.app) | Open Source | Fast local browser image compressor for WebP, AVIF, PNG, and JPEG. | Unlimited local image compression with zero uploads. | Yes (Apache-2.0) | 2026-06-14 |
 | [Cobalt](https://cobalt.tools) | Open Source | Minimal, ad-free open-source media utility for saving public web audio & video cleanly. | Free web tool and self-hostable open-source instance. Respect creator copyrights and platform terms. | Yes (AGPL-3.0) | 2026-06-12 |
+| [HandBrake](https://handbrake.fr) | Open Source | Open-source video transcoder shrinking massive recordings cleanly with presets. | 100% free GPL-2.0 desktop video converter. | Yes (GPL-2.0) | 2026-06-16 |
+| [LocalSend](https://localsend.org) | Open Source | Open-source cross-platform AirDrop replacement over your local Wi-Fi network. | 100% free with no file size caps. | Yes (Apache-2.0) | 2026-06-15 |
+| [Pandoc](https://pandoc.org) | Open Source | Universal open-source document converter between Markdown, DOCX, PDF, EPUB, and HTML. | 100% free GPL-2.0 CLI converter. | Yes (GPL-2.0) | 2026-06-16 |
+| [Squoosh](https://squoosh.app) | Open Source | Fast local browser image compressor for WebP, AVIF, PNG, and JPEG. | Unlimited local image compression with zero uploads. | Yes (Apache-2.0) | 2026-06-14 |

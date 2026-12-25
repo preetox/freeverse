@@ -34,8 +34,8 @@ Transactional email APIs and newsletter platforms.
 
 | Resource | Pricing | Summary | Free-Tier Limits | Open Source | Verified |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Resend](https://resend.com) | Free Tier | Modern developer-friendly email API with React Email templates and free monthly quota. | 3,000 emails/month (100/day) and 1 custom domain free. | Yes (MIT (React Email SDK)) | 2026-06-14 |
 | [Buttondown](https://buttondown.com) | Free Tier | Minimal, Markdown-first newsletter platform free up to your first 100 subscribers. | Free for up to 100 subscribers; scales cleanly with optional paid tiers. | No | 2026-06-12 |
+| [Resend](https://resend.com) | Free Tier | Modern developer-friendly email API with React Email templates and free monthly quota. | 3,000 emails/month (100/day) and 1 custom domain free. | Yes (MIT (React Email SDK)) | 2026-06-14 |
 
 ### Website Builders (2)
 

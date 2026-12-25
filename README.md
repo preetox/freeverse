@@ -18,10 +18,10 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Resources-155_Verified-E8A334?style=flat-square" alt="155 Verified Resources" />
-    <img src="https://img.shields.io/badge/Categories-11-141413?style=flat-square" alt="11 Categories" />
-    <img src="https://img.shields.io/badge/Subcategories-96-1F7A4C?style=flat-square" alt="96 Subcategories" />
-    <img src="https://img.shields.io/badge/Open_Source-114-C87E12?style=flat-square" alt="114 Open Source" />
+    <img src="https://img.shields.io/badge/Resources-216_Verified-E8A334?style=flat-square" alt="216 Verified Resources" />
+    <img src="https://img.shields.io/badge/Categories-13-141413?style=flat-square" alt="13 Categories" />
+    <img src="https://img.shields.io/badge/Subcategories-102-1F7A4C?style=flat-square" alt="102 Subcategories" />
+    <img src="https://img.shields.io/badge/Open_Source-161-C87E12?style=flat-square" alt="161 Open Source" />
     <img src="https://img.shields.io/badge/Last_Verified-2026-06-16-3B82F6?style=flat-square" alt="Last Verified 2026-06-16" />
     <img src="https://img.shields.io/badge/License-MIT-5C5850?style=flat-square" alt="MIT License" />
   </p>
@@ -60,10 +60,10 @@ The original FREEVERSE coding-cat mascot (preserved at `public/mascot/mascot-ori
 
 | Metric | Value |
 | :--- | ---: |
-| **Verified Resources** | 155 |
-| **Parent Categories** | 11 |
-| **Subcategories (0 empty)** | 96 |
-| **Open-Source Entries** | 114 |
+| **Verified Resources** | 216 |
+| **Parent Categories** | 13 |
+| **Subcategories (0 empty)** | 102 |
+| **Open-Source Entries** | 161 |
 | **Use-Case Collections** | 16 |
 | **Most Recent Verification** | `2026-06-16` |
 
@@ -74,16 +74,18 @@ The original FREEVERSE coding-cat mascot (preserved at `public/mascot/mascot-ori
 | Category | Index | Subcategories | Resources | Focus |
 | :--- | :--- | :---: | :---: | :--- |
 | [AI & Artificial Intelligence](#ai) | [Full page](./docs/catalog/ai.md) | 11 | **19** | Free AI assistants, coding copilots, local LLM runners, open-source models, free inference APIs, image, voice, and automation tools. |
-| [Development](#development) | [Full page](./docs/catalog/development.md) | 16 | **34** | Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frameworks, CI/CD, auth, monitoring, and developer utilities. |
-| [Design & Creative](#design-creative) | [Full page](./docs/catalog/design-creative.md) | 14 | **24** | Open-source editors, fonts, SVG icons, illustrations, stock photography, video, UI kits, 3D software, and audio assets. |
-| [Learning](#learning) | [Full page](./docs/catalog/learning.md) | 10 | **15** | Free university lectures, interactive coding curricula, documentation hubs, open textbooks, research archives, and student benefits. |
-| [Productivity](#productivity) | [Full page](./docs/catalog/productivity.md) | 10 | **17** | Local-first notes, open-source workspaces, task managers, PDF tools, file converters, cloud sync, and workflow automation. |
-| [Media & Entertainment](#media-entertainment) | [Full page](./docs/catalog/media-entertainment.md) | 7 | **8** | Public-domain books, legally free cinema archives, open-source games, Creative Commons music, and creative communities. |
+| [Development](#development) | [Full page](./docs/catalog/development.md) | 16 | **47** | Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frameworks, CI/CD, auth, monitoring, and developer utilities. |
+| [Design & Creative](#design-creative) | [Full page](./docs/catalog/design-creative.md) | 14 | **30** | Open-source editors, fonts, SVG icons, illustrations, stock photography, video, UI kits, 3D software, and audio assets. |
+| [Learning](#learning) | [Full page](./docs/catalog/learning.md) | 10 | **16** | Free university lectures, interactive coding curricula, documentation hubs, open textbooks, research archives, and student benefits. |
+| [Productivity](#productivity) | [Full page](./docs/catalog/productivity.md) | 10 | **19** | Local-first notes, open-source workspaces, task managers, PDF tools, file converters, cloud sync, and workflow automation. |
+| [Media & Entertainment](#media-entertainment) | [Full page](./docs/catalog/media-entertainment.md) | 7 | **11** | Public-domain books, legally free cinema archives, open-source games, Creative Commons music, and creative communities. |
 | [Business](#business) | [Full page](./docs/catalog/business.md) | 8 | **10** | Privacy-friendly analytics, SEO tools, newsletters, website builders, e-commerce engines, and startup essentials. |
-| [Privacy & Security](#privacy-security) | [Full page](./docs/catalog/privacy-security.md) | 6 | **7** | Audited password managers, hardened browsers, encryption utilities, security testing tools, and privacy education. |
-| [Everyday Internet](#everyday-internet) | [Full page](./docs/catalog/everyday-internet.md) | 8 | **9** | Clever utilities, open maps, calculators, public archives, accessibility helpers, and genuine hidden internet gems. |
-| [Science & Research](#science-research) | [Full page](./docs/catalog/science-research.md) | 3 | **5** | Open-access journals, public datasets, space & climate archives, reference management, and computational science notebooks. |
-| [OS, Networking & Self-Hosted](#self-hosted-os) | [Full page](./docs/catalog/self-hosted-os.md) | 3 | **7** | Free Linux & BSD operating systems, home-server suites, networking tools, VPN meshes, and self-hosted cloud replacements. |
+| [Privacy & Security](#privacy-security) | [Full page](./docs/catalog/privacy-security.md) | 6 | **13** | Audited password managers, hardened browsers, encryption utilities, security testing tools, and privacy education. |
+| [Everyday Internet](#everyday-internet) | [Full page](./docs/catalog/everyday-internet.md) | 8 | **16** | Clever utilities, open maps, calculators, public archives, accessibility helpers, and genuine hidden internet gems. |
+| [Science & Research](#science-research) | [Full page](./docs/catalog/science-research.md) | 3 | **9** | Open-access journals, public datasets, space & climate archives, reference management, and computational science notebooks. |
+| [OS, Networking & Self-Hosted](#self-hosted-os) | [Full page](./docs/catalog/self-hosted-os.md) | 3 | **12** | Free Linux & BSD operating systems, home-server suites, networking tools, VPN meshes, and self-hosted cloud replacements. |
+| [Writing & Publishing](#writing-publishing) | [Full page](./docs/catalog/writing-publishing.md) | 3 | **7** | Free writing editors, grammar checkers, Markdown publishers, static blogs, zines, and independent publishing tools. |
+| [No-Code & Data Tools](#no-code-automation) | [Full page](./docs/catalog/no-code-automation.md) | 3 | **7** | Open-source databases with visual UIs, form builders, dashboards, scrapers, and internal tool builders. |
 
 ---
 
@@ -117,33 +119,33 @@ Browse by **what you want to accomplish**, not only by product type:
 | Paid Product | Legitimate Free &amp; Open-Source Alternatives |
 | :--- | :--- |
 | **OpenAI API** | [Ollama](https://ollama.com) · [GroqCloud](https://console.groq.com) · [OpenRouter](https://openrouter.ai) · [Google AI Studio](https://aistudio.google.com) |
+| **WordPress** | [Astro](https://astro.build) · [Hugo](https://gohugo.io) · [Publii](https://getpublii.com) · [Bear Blog](https://bearblog.dev) |
 | **Adobe Photoshop** | [Photopea](https://www.photopea.com) · [GIMP](https://www.gimp.org) · [Krita](https://krita.org) |
+| **Airtable** | [NocoDB](https://nocodb.com) · [Baserow](https://baserow.io) · [Grist](https://www.getgrist.com) |
+| **Firebase** | [Supabase](https://supabase.com) · [Appwrite](https://appwrite.io) · [PocketBase](https://pocketbase.io) |
 | **Notion** | [Obsidian](https://obsidian.md) · [AppFlowy](https://appflowy.io) · [Logseq](https://logseq.com) |
-| **WordPress** | [Astro](https://astro.build) · [Hugo](https://gohugo.io) · [Publii](https://getpublii.com) |
 | **1Password** | [Bitwarden](https://bitwarden.com) · [KeePassXC](https://keepassxc.org) |
 | **Adobe Premiere Pro** | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) · [Kdenlive](https://kdenlive.org) |
 | **Camtasia** | [OBS Studio](https://obsproject.com) · [Kdenlive](https://kdenlive.org) |
 | **ChatGPT** | [Ollama](https://ollama.com) · [LM Studio](https://lmstudio.ai) |
 | **ChatGPT Plus** | [Perplexity](https://www.perplexity.ai) · [Open WebUI](https://openwebui.com) |
+| **Datadog** | [Sentry](https://sentry.io) · [Grafana](https://grafana.com) |
 | **Dropbox** | [Syncthing](https://syncthing.net) · [Nextcloud](https://nextcloud.com) |
-| **Firebase** | [Supabase](https://supabase.com) · [Appwrite](https://appwrite.io) |
 | **Google Drive** | [Syncthing](https://syncthing.net) · [Nextcloud](https://nextcloud.com) |
+| **Google Maps API** | [OpenStreetMap](https://www.openstreetmap.org) · [OpenFreeMap](https://openfreemap.org) |
 | **Heroku Postgres** | [Supabase](https://supabase.com) · [Neon](https://neon.tech) |
 | **LastPass** | [Bitwarden](https://bitwarden.com) · [KeePassXC](https://keepassxc.org) |
 | **Lucidchart** | [Excalidraw](https://excalidraw.com) · [Mermaid](https://mermaid.js.org) |
 | **Mailchimp** | [Buttondown](https://buttondown.com) · [Listmonk](https://listmonk.app) |
 | **Make** | [n8n](https://n8n.io) · [Activepieces](https://www.activepieces.com) |
-| **Photoshop** | [Photopea](https://www.photopea.com) · [GIMP](https://www.gimp.org) |
-| **Postman** | [Bruno](https://www.usebruno.com) · [Hoppscotch](https://hoppscotch.io) |
-| **Roam Research** | [Obsidian](https://obsidian.md) · [Logseq](https://logseq.com) |
-| **Shutterstock** | [Unsplash](https://unsplash.com) · [Pexels](https://www.pexels.com) |
-| **Sublime Text** | [Visual Studio Code](https://code.visualstudio.com) · [Zed](https://zed.dev) |
+| **Mapbox** | [OpenStreetMap](https://www.openstreetmap.org) · [OpenFreeMap](https://openfreemap.org) |
+| **Medium** | [Ghost](https://ghost.org) · [Bear Blog](https://bearblog.dev) |
 
 ---
 
 ## Complete Resource Directory
 
-Expand any category below for the full verified table (all **155** entries generated automatically from [`data/seed/resources.json`](./data/seed/resources.json)):
+Expand any category below for the full verified table (all **216** entries generated automatically from [`data/seed/resources.json`](./data/seed/resources.json)):
 
 <a id="ai"></a>
 <details>
@@ -155,9 +157,9 @@ Free AI assistants, coding copilots, local LLM runners, open-source models, free
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [LibreChat](https://www.librechat.ai) | `Open Source` | OSS | Open-source unified chat workspace connecting free APIs, Ollama, and custom agents. | MIT-licensed self-hosted UI; API token costs depend on chosen provider. |
 | [LM Studio](https://lmstudio.ai) | `Completely Free` | — | Polished desktop app for discovering and running local open-weight LLMs with zero CLI. | Free for personal use on Windows, macOS (Apple Silicon), and Linux; hardware dependent. |
 | [Open WebUI](https://openwebui.com) | `Open Source` | OSS | Self-hosted, ChatGPT-style interface for Ollama and any OpenAI-compatible API. | Free self-hosted web app (bring your own local model or API key). |
-| [LibreChat](https://www.librechat.ai) | `Open Source` | OSS | Open-source unified chat workspace connecting free APIs, Ollama, and custom agents. | MIT-licensed self-hosted UI; API token costs depend on chosen provider. |
 
 #### AI Coding (1)
 
@@ -213,8 +215,8 @@ Free AI assistants, coding copilots, local LLM runners, open-source models, free
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Ollama](https://ollama.com) | `Open Source` | OSS | Run open-weight LLMs locally on macOS, Linux, and Windows with one command. | Unlimited local inference; limited only by your hardware RAM/VRAM. |
 | [Hugging Face](https://huggingface.co) | `Free Tier` | OSS | The open-source hub for AI models, datasets, interactive Spaces, and ML libraries. | Free unlimited public model & dataset hosting; free CPU Spaces with rate-limited Inference API credits. |
+| [Ollama](https://ollama.com) | `Open Source` | OSS | Run open-weight LLMs locally on macOS, Linux, and Windows with one command. | Unlimited local inference; limited only by your hardware RAM/VRAM. |
 | [vLLM](https://docs.vllm.ai) | `Open Source` | OSS | High-throughput open-source inference and serving engine for local LLMs. | Apache-2.0 open source; requires compatible GPU hardware. |
 
 #### Free AI APIs (3)
@@ -229,14 +231,15 @@ Free AI assistants, coding copilots, local LLM runners, open-source models, free
 
 <a id="development"></a>
 <details>
-<summary><strong>Development</strong> — 34 resources across 16 subcategories (<a href="./docs/catalog/development.md">standalone index</a>)</summary>
+<summary><strong>Development</strong> — 47 resources across 16 subcategories (<a href="./docs/catalog/development.md">standalone index</a>)</summary>
 
 Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frameworks, CI/CD, auth, monitoring, and developer utilities.
 
-#### Hosting (2)
+#### Hosting (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Caddy](https://caddyserver.com) | `Open Source` | OSS | Open-source web server with automatic HTTPS certificates out of the box. | 100% free Apache-2.0 reverse proxy & static server. |
 | [Cloudflare Pages](https://pages.cloudflare.com) | `Free Tier` | — | Fast global JAMstack & full-stack site hosting with unlimited free bandwidth. | Unlimited sites, requests & static bandwidth; 500 builds/month; 100,000 Workers requests/day. |
 | [GitHub Pages](https://pages.github.com) | `Completely Free` | — | Free static website hosting directly from any public GitHub repository. | Free for public repositories (1 GB site size, 100 GB soft monthly bandwidth). |
 
@@ -246,27 +249,32 @@ Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frame
 | :--- | :--- | :---: | :--- | :--- |
 | [Cloudflare Workers](https://workers.cloudflare.com) | `Free Tier` | OSS | Serverless edge compute platform with 100,000 free requests per day. | 100,000 requests/day, 10 ms CPU time per invocation, plus generous free D1 & R2 quotas. |
 
-#### Databases (3)
+#### Databases (6)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Supabase](https://supabase.com) | `Free Tier` | OSS | Open-source PostgreSQL backend with Auth, Storage, Realtime, and Edge Functions. | 2 active projects, 500 MB Postgres database, 1 GB file storage, 50,000 MAU. Inactive projects pause after 7 days. |
+| [DuckDB](https://duckdb.org) | `Open Source` | OSS | Blazing-fast in-process analytical SQL database for CSV, Parquet, and JSON files. | 100% free MIT-licensed embedded database. |
 | [Neon](https://neon.tech) | `Free Tier` | OSS | Serverless PostgreSQL with database branching, scale-to-zero, and a generous free tier. | Free tier includes multiple projects, 0.5 GB storage per project, branching, and monthly compute hours. |
+| [SQLite](https://www.sqlite.org) | `Public Domain` | OSS | World's most widely deployed public-domain embedded relational SQL database engine. | Dedicated to the public domain — zero licensing restrictions ever. |
+| [Supabase](https://supabase.com) | `Free Tier` | OSS | Open-source PostgreSQL backend with Auth, Storage, Realtime, and Edge Functions. | 2 active projects, 500 MB Postgres database, 1 GB file storage, 50,000 MAU. Inactive projects pause after 7 days. |
 | [Turso](https://turso.tech) | `Free Tier` | OSS | Edge-hosted SQLite (libSQL) database with huge free read/write quotas. | Free Starter plan includes 5 GB storage, 100 databases, and high monthly read/write row allowances. |
+| [Valkey](https://valkey.io) | `Open Source` | OSS | Linux Foundation open-source in-memory key-value datastore (BSD fork of Redis). | 100% free BSD-3-Clause open source. |
 
 #### APIs (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [NASA Open APIs](https://api.nasa.gov) | `Public Domain` | OSS | Public-domain space imagery, Mars rover photos, astronomy, and Earth data APIs. | Free demo key works immediately; registered free key grants 1,000 requests/hour. |
 | [Open-Meteo](https://open-meteo.com) | `Open Source` | OSS | Open-source global weather forecast API requiring zero signup and zero API keys. | Free up to 10,000 API calls/day for non-commercial projects; commercial plans available. |
 | [Public APIs Directory](https://github.com/public-apis/public-apis) | `Open Source` | OSS | Community-curated index of hundreds of free public REST APIs across every category. | Free community index; each listed API has its own free-tier terms. |
-| [NASA Open APIs](https://api.nasa.gov) | `Public Domain` | OSS | Public-domain space imagery, Mars rover photos, astronomy, and Earth data APIs. | Free demo key works immediately; registered free key grants 1,000 requests/hour. |
 
-#### Backend Services (1)
+#### Backend Services (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Appwrite](https://appwrite.io) | `Free Tier` | OSS | Open-source backend-as-a-service with Auth, Databases, Storage, and Functions. | Free cloud plan for hobby apps; unlimited self-hosting via Docker. |
+| [Directus](https://directus.io) | `Open Source` | OSS | Instant open-source headless CMS and REST/GraphQL API on top of any SQL database. | Source-available BSL-1.1 free for orgs under revenue threshold. |
+| [PocketBase](https://pocketbase.io) | `Open Source` | OSS | Single-file open-source backend with SQLite, Auth, realtime, and Admin UI. | 100% free MIT-licensed Go binary you can run anywhere. |
 
 #### Frontend Tools (1)
 
@@ -274,13 +282,14 @@ Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frame
 | :--- | :--- | :---: | :--- | :--- |
 | [Tailwind CSS](https://tailwindcss.com) | `Open Source` | OSS | Utility-first CSS framework for building clean, responsive interfaces rapidly. | Core framework is MIT-licensed and free forever. |
 
-#### Code Editors (3)
+#### Code Editors (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Neovim](https://neovim.io) | `Open Source` | OSS | Hyperextensible, keyboard-first open-source terminal editor powered by Lua. | 100% free Apache-2.0 terminal editor. |
 | [Visual Studio Code](https://code.visualstudio.com) | `Completely Free` | OSS | Lightweight, endlessly extensible code editor for every language and platform. | Completely free for personal and commercial use. (For pure OSS builds without telemetry, see VSCodium.) |
-| [Zed](https://zed.dev) | `Open Source` | OSS | Blazing-fast, GPU-accelerated open-source code editor built in Rust. | Editor is free and open source; optional hosted AI usage has paid plans. |
 | [VSCodium](https://vscodium.com) | `Open Source` | OSS | Community-built, telemetry-free MIT-licensed binary distribution of VS Code. | 100% free MIT binaries with Microsoft telemetry disabled. |
+| [Zed](https://zed.dev) | `Open Source` | OSS | Blazing-fast, GPU-accelerated open-source code editor built in Rust. | Editor is free and open source; optional hosted AI usage has paid plans. |
 
 #### IDEs (2)
 
@@ -289,29 +298,31 @@ Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frame
 | [Android Studio](https://developer.android.com/studio) | `Completely Free` | OSS | Official free IDE for building Android, Kotlin, and Jetpack Compose applications. | Completely free official IDE with built-in device emulator and profiler. |
 | [Eclipse IDE](https://www.eclipse.org/ide/) | `Open Source` | OSS | Mature open-source IDE for Java, C/C++, embedded systems, and enterprise engineering. | 100% free and open source under EPL-2.0. |
 
-#### Libraries (2)
+#### Libraries (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Zod](https://zod.dev) | `Open Source` | OSS | TypeScript-first schema declaration and runtime validation library with zero dependencies. | 100% free MIT-licensed npm package. |
+| [Bun](https://bun.sh) | `Open Source` | OSS | All-in-one fast JavaScript/TypeScript runtime, bundler, test runner, and package manager. | 100% free MIT-licensed runtime. |
+| [Deno](https://deno.com) | `Open Source` | OSS | Secure-by-default JavaScript & TypeScript runtime with built-in linter, tests, and fmt. | MIT runtime is free; Deno Deploy includes a free hobby tier. |
 | [HTMX](https://htmx.org) | `Open Source` | OSS | Tiny open-source library adding AJAX, CSS transitions, and WebSockets via HTML attributes. | Zero-BSD open-source library (~14 KB gzipped). |
+| [Zod](https://zod.dev) | `Open Source` | OSS | TypeScript-first schema declaration and runtime validation library with zero dependencies. | 100% free MIT-licensed npm package. |
 
 #### Frameworks (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Next.js](https://nextjs.org) | `Open Source` | OSS | Production React framework with App Router, Server Components, and static export. | MIT-licensed framework with no licensing fees; host on any Node or static platform. |
-| [Flutter](https://flutter.dev) | `Open Source` | OSS | Open-source UI toolkit for compiling native mobile, web, and desktop apps from one codebase. | Free BSD-3-Clause framework for personal and commercial apps. |
 | [Astro](https://astro.build) | `Open Source` | OSS | Content-first web framework that ships zero JavaScript by default. | Completely free and MIT-licensed. |
+| [Flutter](https://flutter.dev) | `Open Source` | OSS | Open-source UI toolkit for compiling native mobile, web, and desktop apps from one codebase. | Free BSD-3-Clause framework for personal and commercial apps. |
 | [Hono](https://hono.dev) | `Open Source` | OSS | Ultrafast, lightweight Web Standards API framework for Cloudflare, Bun, Deno, and Node. | MIT-licensed framework free everywhere. |
+| [Next.js](https://nextjs.org) | `Open Source` | OSS | Production React framework with App Router, Server Components, and static export. | MIT-licensed framework with no licensing fees; host on any Node or static platform. |
 
 #### DevOps (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [GitHub Free](https://github.com) | `Free Tier` | — | Unlimited public and private Git repositories, Issues, PRs, and code collaboration. | Unlimited public & private repos; 2,000 private Actions minutes/mo; 500 MB Packages. |
-| [Docker Engine](https://www.docker.com/products/container-runtime/) | `Open Source` | OSS | Open-source container runtime for packaging and running reproducible Linux applications. | Docker Engine (Moby) is free on Linux; Docker Desktop is free for small businesses & personal use. |
 | [Coolify](https://coolify.io) | `Open Source` | OSS | Self-hosted open-source Heroku, Netlify, and Vercel alternative for any VPS. | Self-hosted software is completely free (you only pay for your own server, if any). |
+| [Docker Engine](https://www.docker.com/products/container-runtime/) | `Open Source` | OSS | Open-source container runtime for packaging and running reproducible Linux applications. | Docker Engine (Moby) is free on Linux; Docker Desktop is free for small businesses & personal use. |
+| [GitHub Free](https://github.com) | `Free Tier` | — | Unlimited public and private Git repositories, Issues, PRs, and code collaboration. | Unlimited public & private repos; 2,000 private Actions minutes/mo; 500 MB Packages. |
 
 #### CI/CD (1)
 
@@ -325,20 +336,24 @@ Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frame
 | :--- | :--- | :---: | :--- | :--- |
 | [Better Auth](https://www.better-auth.com) | `Open Source` | OSS | Comprehensive, framework-agnostic open-source authentication library for TypeScript. | Unlimited users — MIT-licensed library backed by your own database. |
 
-#### Monitoring (2)
+#### Monitoring (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Uptime Kuma](https://uptime.kuma.pet) | `Open Source` | OSS | Beautiful, self-hosted open-source uptime monitoring tool with status pages and alerts. | 100% free MIT-licensed self-hosted monitor. |
+| [Grafana](https://grafana.com) | `Open Source` | OSS | Open-source observability dashboards for logs, metrics, traces, and alerts. | Free AGPL self-hosted edition; generous Grafana Cloud free tier. |
+| [OpenTelemetry](https://opentelemetry.io) | `Open Source` | OSS | Vendor-neutral open-source framework for distributed tracing, metrics, and logs. | 100% free Apache-2.0 CNCF standard. |
 | [Sentry](https://sentry.io) | `Free Tier` | OSS | Real-time error tracking and performance monitoring with a free Developer tier. | Free Developer plan for 1 user with 5,000 errors/month and limited tracing & replays. |
+| [Uptime Kuma](https://uptime.kuma.pet) | `Open Source` | OSS | Beautiful, self-hosted open-source uptime monitoring tool with status pages and alerts. | 100% free MIT-licensed self-hosted monitor. |
 
-#### Testing (3)
+#### Testing (5)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Bruno](https://www.usebruno.com) | `Open Source` | OSS | Fast, offline-first, Git-friendly open-source API client without cloud lock-in. | Core open-source desktop client & CLI are free with no cloud sync required. |
-| [Playwright](https://playwright.dev) | `Open Source` | OSS | Reliable open-source end-to-end browser testing across Chromium, Firefox, and WebKit. | Apache-2.0 licensed and free for unlimited local and CI runs. |
 | [Hoppscotch](https://hoppscotch.io) | `Open Source` | OSS | Lightweight, browser-based open-source API development ecosystem. | Free web app and MIT self-hosted edition; optional cloud team plans available. |
+| [k6](https://k6.io) | `Open Source` | OSS | Modern open-source load and performance testing tool scripted in JavaScript. | Free AGPL-3.0 local CLI runner; optional paid Cloud tests. |
+| [Playwright](https://playwright.dev) | `Open Source` | OSS | Reliable open-source end-to-end browser testing across Chromium, Firefox, and WebKit. | Apache-2.0 licensed and free for unlimited local and CI runs. |
+| [Vitest](https://vitest.dev) | `Open Source` | OSS | Fast Vite-native unit testing framework with Jest-compatible assertions. | 100% free MIT-licensed test runner. |
 
 #### Developer Utilities (2)
 
@@ -351,38 +366,42 @@ Free hosting, cloud platforms, PostgreSQL databases, public APIs, editors, frame
 
 <a id="design-creative"></a>
 <details>
-<summary><strong>Design &amp; Creative</strong> — 24 resources across 14 subcategories (<a href="./docs/catalog/design-creative.md">standalone index</a>)</summary>
+<summary><strong>Design &amp; Creative</strong> — 30 resources across 14 subcategories (<a href="./docs/catalog/design-creative.md">standalone index</a>)</summary>
 
 Open-source editors, fonts, SVG icons, illustrations, stock photography, video, UI kits, 3D software, and audio assets.
 
-#### Design & Image Editors (4)
+#### Design & Image Editors (5)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Photopea](https://www.photopea.com) | `Completely Free` | — | Full-featured browser photo editor compatible with PSD, XD, Sketch, and RAW files. | Full editor is free and ad-supported; optional low-cost ad-free tier available. |
+| [Coolors](https://coolors.co) | `Freemium` | — | Fast browser color palette generator with WCAG contrast checking and export. | Core generator & contrast checker free; paid Pro unlocks unlimited saves. |
 | [GIMP](https://www.gimp.org) | `Open Source` | OSS | Open-source desktop image manipulation program for retouching and composition. | 100% free and open source with zero limitations. |
 | [Inkscape](https://inkscape.org) | `Open Source` | OSS | Open-source professional vector graphics editor built natively around SVG. | 100% free and open source forever. |
 | [Krita](https://krita.org) | `Open Source` | OSS | Professional open-source digital painting and 2D animation program built by artists. | Free desktop downloads with zero subscriptions. |
+| [Photopea](https://www.photopea.com) | `Completely Free` | — | Full-featured browser photo editor compatible with PSD, XD, Sketch, and RAW files. | Full editor is free and ad-supported; optional low-cost ad-free tier available. |
 
 #### Fonts (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Google Fonts](https://fonts.google.com) | `Open Source` | OSS | Library of 1,700+ open-source font families free for web and commercial print use. | Free for personal and commercial use under SIL OFL / Apache-2.0. |
 | [Fontshare](https://www.fontshare.com) | `Completely Free` | — | Free, foundry-grade professional typefaces (Satoshi, Clash Display, General Sans) by ITF. | 100% free for personal and commercial projects (self-hostable webfonts & desktop OTF). |
+| [Google Fonts](https://fonts.google.com) | `Open Source` | OSS | Library of 1,700+ open-source font families free for web and commercial print use. | Free for personal and commercial use under SIL OFL / Apache-2.0. |
 
-#### Icons (2)
+#### Icons (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Heroicons](https://heroicons.com) | `Open Source` | OSS | Handcrafted MIT-licensed SVG UI icons from the makers of Tailwind CSS. | 100% free MIT-licensed SVG & React/Vue icons. |
 | [Lucide Icons](https://lucide.dev) | `Open Source` | OSS | 1,500+ crisp, consistent open-source SVG icons with first-class framework packages. | Free for personal and commercial products under the ISC license. |
 | [Phosphor Icons](https://phosphoricons.com) | `Open Source` | OSS | Flexible open-source icon family with 6 weights (Thin to Duotone) for React, Vue & Figma. | MIT-licensed for commercial and personal apps. |
+| [Tabler Icons](https://tabler.io/icons) | `Open Source` | OSS | 5,800+ crisp free MIT-licensed SVG icons designed on a consistent 24px grid. | 100% free MIT-licensed SVG icons. |
 
-#### Illustrations (2)
+#### Illustrations (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Excalidraw](https://excalidraw.com) | `Open Source` | OSS | Open-source hand-drawn virtual whiteboard for architecture diagrams and sketches. | Core whiteboard is MIT-licensed and unlimited; optional Excalidraw+ adds workspaces. |
+| [Open Peeps](https://www.openpeeps.com) | `Public Domain` | — | Hand-drawn CC0 vector illustration library you can mix and match for free. | CC0 Public Domain — commercial and personal use with zero attribution. |
 | [unDraw](https://undraw.co) | `Completely Free` | — | Open-source SVG illustrations with instant brand-color customization and no attribution. | Free for commercial and personal use with no attribution required. |
 
 #### Stock Photos (1)
@@ -416,10 +435,11 @@ Open-source editors, fonts, SVG icons, illustrations, stock photography, video, 
 | :--- | :--- | :---: | :--- | :--- |
 | [HTML5 UP](https://html5up.net) | `Completely Free` | — | Handcrafted, responsive HTML5 + CSS3 website templates released under Creative Commons. | Free personal & commercial use with simple CCA 3.0 footer attribution. |
 
-#### Mockups (1)
+#### Mockups (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Carbon](https://carbon.now.sh) | `Open Source` | OSS | Create clean, shareable PNG/SVG code snippet images directly in the browser. | 100% free MIT-licensed web app. |
 | [Shots.so](https://shots.so) | `Freemium` | — | Create crisp browser, phone, and laptop presentation mockups directly in your browser. | High-res static mockups free with no watermark; optional Pro unlocks extra layouts. |
 
 #### 3D & Assets (2)
@@ -441,19 +461,20 @@ Open-source editors, fonts, SVG icons, illustrations, stock photography, video, 
 | :--- | :--- | :---: | :--- | :--- |
 | [Audacity](https://www.audacityteam.org) | `Open Source` | OSS | Classic open-source multi-track audio recorder and editor for podcasts and music. | 100% free and open source. |
 
-#### Animation Assets (3)
+#### Animation Assets (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [OBS Studio](https://obsproject.com) | `Open Source` | OSS | Open-source screen recording and live streaming software used worldwide. | Completely free and unlimited under GPL-2.0. |
 | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | `Freemium` | — | Hollywood-standard video editor, color grader, VFX, and audio studio — free tier. | Free up to 4K 60fps export with zero watermarks. Paid Studio unlocks neural AI tools, higher resolutions & 10-bit extras |
+| [FFmpeg](https://ffmpeg.org) | `Open Source` | OSS | Universal open-source CLI toolkit to convert, trim, stream, and process any audio or video. | 100% free LGPL/GPL command-line multimedia suite. |
 | [Kdenlive](https://kdenlive.org) | `Open Source` | OSS | Open-source multi-track desktop video editor built on FFmpeg with zero watermarks. | 100% free GPL-3.0 desktop video editor. |
+| [OBS Studio](https://obsproject.com) | `Open Source` | OSS | Open-source screen recording and live streaming software used worldwide. | Completely free and unlimited under GPL-2.0. |
 
 </details>
 
 <a id="learning"></a>
 <details>
-<summary><strong>Learning</strong> — 15 resources across 10 subcategories (<a href="./docs/catalog/learning.md">standalone index</a>)</summary>
+<summary><strong>Learning</strong> — 16 resources across 10 subcategories (<a href="./docs/catalog/learning.md">standalone index</a>)</summary>
 
 Free university lectures, interactive coding curricula, documentation hubs, open textbooks, research archives, and student benefits.
 
@@ -467,15 +488,16 @@ Free university lectures, interactive coding curricula, documentation hubs, open
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Roadmap.sh](https://roadmap.sh) | `Open Source` | OSS | Community-driven interactive visual roadmaps, guides, and projects for tech careers. | Core roadmaps and guides are free; optional account tracks progress. |
 | [Full Stack Open](https://fullstackopen.com/en/) | `Completely Free` | OSS | University of Helsinki's free modern web dev course covering React, Node, GraphQL, TS & Docker. | 100% free university-level open course with free certificate upon completion. |
 | [Missing Semester (MIT)](https://missing.csail.mit.edu) | `Completely Free` | OSS | Free MIT course teaching the shell, Git, Vim, debugging, and command-line mastery. | Free public lecture videos and written notes with no login. |
+| [Roadmap.sh](https://roadmap.sh) | `Open Source` | OSS | Community-driven interactive visual roadmaps, guides, and projects for tech careers. | Core roadmaps and guides are free; optional account tracks progress. |
 
-#### Documentation (1)
+#### Documentation (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [MDN Web Docs](https://developer.mozilla.org) | `Open Source` | OSS | The gold-standard open documentation for HTML, CSS, JavaScript, and Web APIs. | Free core docs and tutorials; optional MDN Plus adds bookmarks/offline extras. |
+| [Wikipedia](https://www.wikipedia.org) | `Completely Free` | — | Free, ad-free, volunteer-edited encyclopedia in over 300 languages. | 100% free public nonprofit knowledge base. |
 
 #### Programming Education (1)
 
@@ -526,7 +548,7 @@ Free university lectures, interactive coding curricula, documentation hubs, open
 
 <a id="productivity"></a>
 <details>
-<summary><strong>Productivity</strong> — 17 resources across 10 subcategories (<a href="./docs/catalog/productivity.md">standalone index</a>)</summary>
+<summary><strong>Productivity</strong> — 19 resources across 10 subcategories (<a href="./docs/catalog/productivity.md">standalone index</a>)</summary>
 
 Local-first notes, open-source workspaces, task managers, PDF tools, file converters, cloud sync, and workflow automation.
 
@@ -534,9 +556,9 @@ Local-first notes, open-source workspaces, task managers, PDF tools, file conver
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Obsidian](https://obsidian.md) | `Freemium` | — | Local-first Markdown knowledge base and note app with graph view and 1,800+ plugins. | Core app & all plugins are 100% free (even for work). Paid Sync/Publish add-ons are optional. |
 | [AppFlowy](https://appflowy.io) | `Open Source` | OSS | Open-source Notion alternative with docs, kanban boards, databases, and self-hosting. | Open-source desktop & self-hosted versions are free; hosted cloud plans are optional. |
 | [Logseq](https://logseq.com) | `Open Source` | OSS | Open-source privacy-first outliner and knowledge graph built on Markdown & Org files. | Completely free and open source for desktop and mobile. |
+| [Obsidian](https://obsidian.md) | `Freemium` | — | Local-first Markdown knowledge base and note app with graph view and 1,800+ plugins. | Core app & all plugins are 100% free (even for work). Paid Sync/Publish add-ons are optional. |
 
 #### Project Management (1)
 
@@ -579,9 +601,9 @@ Local-first notes, open-source workspaces, task managers, PDF tools, file conver
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Calibre](https://calibre-ebook.com) | `Open Source` | OSS | Powerful open-source e-book library manager, converter, and DRM-free EPUB editor. | 100% free GPL-3.0 desktop suite. |
 | [LibreOffice](https://www.libreoffice.org) | `Open Source` | OSS | Complete open-source office suite for documents, spreadsheets, and slides. | 100% free and open source for home, school, and business. |
 | [Typst](https://typst.app) | `Open Source` | OSS | Modern, fast markup-based typesetting system rivaling LaTeX for papers, resumes, and books. | Apache-2.0 CLI compiler is unlimited & free; free web editor plan available. |
-| [Calibre](https://calibre-ebook.com) | `Open Source` | OSS | Powerful open-source e-book library manager, converter, and DRM-free EPUB editor. | 100% free GPL-3.0 desktop suite. |
 
 #### Collaboration (1)
 
@@ -589,19 +611,21 @@ Local-first notes, open-source workspaces, task managers, PDF tools, file conver
 | :--- | :--- | :---: | :--- | :--- |
 | [Zulip](https://zulip.com) | `Open Source` | OSS | Open-source threaded team chat built for async engineering and open-source communities. | Free Cloud plan (10k searchable messages) and completely free unlimited self-hosting. |
 
-#### File Conversion (3)
+#### File Conversion (5)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [LocalSend](https://localsend.org) | `Open Source` | OSS | Open-source cross-platform AirDrop replacement over your local Wi-Fi network. | 100% free with no file size caps. |
-| [Squoosh](https://squoosh.app) | `Open Source` | OSS | Fast local browser image compressor for WebP, AVIF, PNG, and JPEG. | Unlimited local image compression with zero uploads. |
 | [Cobalt](https://cobalt.tools) | `Open Source` | OSS | Minimal, ad-free open-source media utility for saving public web audio & video cleanly. | Free web tool and self-hostable open-source instance. Respect creator copyrights and platform terms. |
+| [HandBrake](https://handbrake.fr) | `Open Source` | OSS | Open-source video transcoder shrinking massive recordings cleanly with presets. | 100% free GPL-2.0 desktop video converter. |
+| [LocalSend](https://localsend.org) | `Open Source` | OSS | Open-source cross-platform AirDrop replacement over your local Wi-Fi network. | 100% free with no file size caps. |
+| [Pandoc](https://pandoc.org) | `Open Source` | OSS | Universal open-source document converter between Markdown, DOCX, PDF, EPUB, and HTML. | 100% free GPL-2.0 CLI converter. |
+| [Squoosh](https://squoosh.app) | `Open Source` | OSS | Fast local browser image compressor for WebP, AVIF, PNG, and JPEG. | Unlimited local image compression with zero uploads. |
 
 </details>
 
 <a id="media-entertainment"></a>
 <details>
-<summary><strong>Media &amp; Entertainment</strong> — 8 resources across 7 subcategories (<a href="./docs/catalog/media-entertainment.md">standalone index</a>)</summary>
+<summary><strong>Media &amp; Entertainment</strong> — 11 resources across 7 subcategories (<a href="./docs/catalog/media-entertainment.md">standalone index</a>)</summary>
 
 Public-domain books, legally free cinema archives, open-source games, Creative Commons music, and creative communities.
 
@@ -611,11 +635,13 @@ Public-domain books, legally free cinema archives, open-source games, Creative C
 | :--- | :--- | :---: | :--- | :--- |
 | [itch.io](https://itch.io) | `Community Access` | — | Open marketplace hosting hundreds of thousands of free indie games, assets, and tools. | Huge catalog filtered by Free; creators may also sell paid items. |
 
-#### Open-Source Games (1)
+#### Open-Source Games (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [0 A.D.](https://play0ad.com) | `Open Source` | OSS | Free open-source historical real-time strategy game with rich 3D graphics. | 100% free and open source with zero ads or in-app purchases. |
+| [Lichess](https://lichess.org) | `Open Source` | OSS | 100% free, ad-free, open-source chess server with puzzles, studies, and Stockfish analysis. | Completely free forever, zero ads, zero paywalls. |
+| [Minetest (Luanti)](https://www.luanti.org) | `Open Source` | OSS | Open-source voxel game engine and sandbox community with hundreds of free mods. | 100% free LGPL-2.1 voxel game platform. |
 
 #### Public-Domain Books (2)
 
@@ -624,11 +650,12 @@ Public-domain books, legally free cinema archives, open-source games, Creative C
 | [Project Gutenberg](https://www.gutenberg.org) | `Public Domain` | — | Over 75,000 free public-domain eBooks in EPUB, Kindle, HTML, and plain text. | Completely free with zero DRM and no login required. |
 | [Standard Ebooks](https://standardebooks.org) | `Public Domain` | OSS | Carefully typeset, proofread, beautifully formatted public-domain classic eBooks. | Completely free, DRM-free, zero ads, no signup. |
 
-#### Legally Free Films (1)
+#### Legally Free Films (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Internet Archive](https://archive.org) | `Public Domain` | — | Nonprofit digital library preserving books, films, audio, software, and the Wayback Machine. | Free nonprofit digital library with public-domain & CC collections. |
+| [VLC Media Player](https://www.videolan.org/vlc/) | `Open Source` | OSS | Open-source cross-platform media player that plays virtually every format with zero ads. | 100% free GPL-2.0 media player. |
 
 #### Free Music (1)
 
@@ -678,8 +705,8 @@ Privacy-friendly analytics, SEO tools, newsletters, website builders, e-commerce
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Resend](https://resend.com) | `Free Tier` | OSS | Modern developer-friendly email API with React Email templates and free monthly quota. | 3,000 emails/month (100/day) and 1 custom domain free. |
 | [Buttondown](https://buttondown.com) | `Free Tier` | — | Minimal, Markdown-first newsletter platform free up to your first 100 subscribers. | Free for up to 100 subscribers; scales cleanly with optional paid tiers. |
+| [Resend](https://resend.com) | `Free Tier` | OSS | Modern developer-friendly email API with React Email templates and free monthly quota. | 3,000 emails/month (100/day) and 1 custom domain free. |
 
 #### Website Builders (2)
 
@@ -710,34 +737,40 @@ Privacy-friendly analytics, SEO tools, newsletters, website builders, e-commerce
 
 <a id="privacy-security"></a>
 <details>
-<summary><strong>Privacy &amp; Security</strong> — 7 resources across 6 subcategories (<a href="./docs/catalog/privacy-security.md">standalone index</a>)</summary>
+<summary><strong>Privacy &amp; Security</strong> — 13 resources across 6 subcategories (<a href="./docs/catalog/privacy-security.md">standalone index</a>)</summary>
 
 Audited password managers, hardened browsers, encryption utilities, security testing tools, and privacy education.
 
-#### Password Managers (1)
+#### Password Managers (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [2FAS Auth](https://2fas.com) | `Open Source` | OSS | Open-source, ad-free TOTP two-factor authenticator with encrypted cloud backup. | 100% free GPL-3.0 mobile authenticator & browser extension. |
+| [Aegis Authenticator](https://getaegis.app) | `Open Source` | OSS | Encrypted, offline-first open-source TOTP 2FA vault for Android. | 100% free GPL-3.0 Android app. |
 | [Bitwarden](https://bitwarden.com) | `Open Source` | OSS | Audited, open-source zero-knowledge password & passkey manager for all devices. | Unlimited passwords, devices & passkeys on the free personal tier. |
 
 #### Privacy Browsers (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [uBlock Origin](https://ublockorigin.com) | `Open Source` | OSS | Fast, lightweight, open-source content blocker for ads, trackers, and malware domains. | 100% free, zero acceptable-ads payoffs, zero telemetry. |
 | [Mullvad Browser](https://mullvad.net/en/browser) | `Open Source` | OSS | Hardened anti-fingerprinting browser co-developed by Tor Project and Mullvad. | Completely free and open source; no account or VPN required. |
+| [uBlock Origin](https://ublockorigin.com) | `Open Source` | OSS | Fast, lightweight, open-source content blocker for ads, trackers, and malware domains. | 100% free, zero acceptable-ads payoffs, zero telemetry. |
 
-#### Encryption (1)
+#### Encryption (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [age (file encryption)](https://github.com/FiloSottile/age) | `Open Source` | OSS | Simple, modern, zero-config open-source command-line file encryption tool. | 100% free BSD-3-Clause CLI tool. |
+| [ExifTool](https://exiftool.org) | `Open Source` | OSS | Open-source CLI to read, edit, or strip hidden metadata from photos, PDFs, and videos. | 100% free Perl open-source tool. |
 | [KeePassXC](https://keepassxc.org) | `Open Source` | OSS | Offline, cross-platform open-source password manager with encrypted local vaults. | 100% free and offline forever. |
+| [VeraCrypt](https://veracrypt.fr) | `Open Source` | OSS | Audited open-source disk and encrypted-container software replacing TrueCrypt. | 100% free cross-platform encryption tool. |
 
-#### Open-Source Security (1)
+#### Open-Source Security (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Have I Been Pwned](https://haveibeenpwned.com) | `Completely Free` | — | Trusted breach check service to verify if your email appeared in public data leaks. | Free for individuals and breach notifications; paid API for enterprise domains. |
+| [SimpleLogin (Community)](https://simplelogin.io) | `Freemium` | OSS | Open-source email alias service protecting your real inbox from spam and tracking. | Free plan includes 10 email aliases; self-hostable MIT/AGPL edition. |
 
 #### Privacy Education (1)
 
@@ -755,7 +788,7 @@ Audited password managers, hardened browsers, encryption utilities, security tes
 
 <a id="everyday-internet"></a>
 <details>
-<summary><strong>Everyday Internet</strong> — 9 resources across 8 subcategories (<a href="./docs/catalog/everyday-internet.md">standalone index</a>)</summary>
+<summary><strong>Everyday Internet</strong> — 16 resources across 8 subcategories (<a href="./docs/catalog/everyday-internet.md">standalone index</a>)</summary>
 
 Clever utilities, open maps, calculators, public archives, accessibility helpers, and genuine hidden internet gems.
 
@@ -765,106 +798,182 @@ Clever utilities, open maps, calculators, public archives, accessibility helpers
 | :--- | :--- | :---: | :--- | :--- |
 | [regex101](https://regex101.com) | `Completely Free` | — | Interactive regular expression tester, debugger, and explainer for major flavors. | Free browser utility with zero login required. |
 
-#### Calculators (1)
+#### Calculators (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Desmos](https://www.desmos.com) | `Completely Free` | — | Fast, interactive graphing, scientific, matrix, and geometry calculators free online. | Completely free for learners, teachers, and everyday use. |
+| [GeoGebra](https://www.geogebra.org) | `Completely Free` | — | Free dynamic math apps for geometry, algebra, calculus, 3D graphing, and probability. | Free for students and teachers worldwide. |
+| [Wolfram Alpha](https://www.wolframalpha.com) | `Freemium` | — | Computational knowledge engine solving math, physics, unit conversions, and dates. | Instant answers free on web; step-by-step solutions require Pro. |
 
-#### Research Tools (1)
+#### Research Tools (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Archive.today](https://archive.today) | `Completely Free` | — | Create permanent snapshots of public web pages that stay readable if sites disappear. | Free public web archiving utility. |
 | [Wikimedia Commons](https://commons.wikimedia.org) | `Public Domain` | — | Open repository of 100M+ freely usable educational photos, diagrams, and audio files. | Free nonprofit repository with open licenses (check each file's attribution rule). |
 
-#### Maps (1)
+#### Maps (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [OpenFreeMap](https://openfreemap.org) | `Open Source` | OSS | Free open-source vector map tiles for websites and apps with zero API keys or usage limits. | Free public vector tiles with zero keys, zero billing, or self-hostable. |
 | [OpenStreetMap](https://www.openstreetmap.org) | `Open Source` | OSS | Community-built open map of the world with free vector data and routing. | Free map browsing and ODbL open map data downloads. |
 
-#### Accessibility (1)
+#### Accessibility (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [WAVE Accessibility Tool](https://wave.webaim.org) | `Completely Free` | — | Visual web accessibility evaluator highlighting contrast, ARIA, and structure issues. | Free web checker & browser extension by WebAIM. |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | `Completely Free` | — | Fast, authoritative WCAG AA/AAA color contrast checker for accessible design. | Free nonprofit utility with zero tracking or logins. |
 
-#### Government & Public Data (1)
+#### Government & Public Data (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Data.gov](https://data.gov) | `Public Domain` | OSS | Open catalog of 300,000+ public government datasets covering climate, transit, and health. | Free public-domain open datasets. |
+| [OpenCorporates](https://opencorporates.com) | `Freemium` | — | Largest open database of companies and public filings worldwide. | Public web search free; commercial bulk API is paid. |
 
-#### Internet Utilities (1)
+#### Internet Utilities (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [CyberChef](https://gchq.github.io/CyberChef/) | `Open Source` | OSS | Open-source 'Cyber Swiss Army Knife' for encoding, hashing, regex, and data parsing. | 100% free and runs purely client-side inside your browser. |
+| [Fast.com](https://fast.com) | `Completely Free` | — | Clean, zero-ad internet download speed check powered by Netflix CDN servers. | Completely free instant browser utility. |
 
 #### Hidden Discoveries (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Neal.fun](https://neal.fun) | `Completely Free` | — | Delightful collection of clever interactive explainers, games, and internet curiosities. | Completely free browser experiences with no login. |
 | [NASA Eyes](https://eyes.nasa.gov) | `Public Domain` | — | Interactive 3D web visualization of planets, asteroids, satellites, and NASA missions live. | Free public NASA interactive web application. |
+| [Neal.fun](https://neal.fun) | `Completely Free` | — | Delightful collection of clever interactive explainers, games, and internet curiosities. | Completely free browser experiences with no login. |
 
 </details>
 
 <a id="science-research"></a>
 <details>
-<summary><strong>Science &amp; Research</strong> — 5 resources across 3 subcategories (<a href="./docs/catalog/science-research.md">standalone index</a>)</summary>
+<summary><strong>Science &amp; Research</strong> — 9 resources across 3 subcategories (<a href="./docs/catalog/science-research.md">standalone index</a>)</summary>
 
 Open-access journals, public datasets, space & climate archives, reference management, and computational science notebooks.
 
-#### Public Datasets (2)
+#### Public Datasets (3)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [Kaggle Datasets](https://www.kaggle.com/datasets) | `Free Tier` | — | Huge public repository of downloadable CSV, JSON, image, and tabular datasets plus notebooks. | Free browsing & downloads with free account; weekly free GPU/TPU notebook quotas. |
+| [NASA Earthdata](https://www.earthdata.nasa.gov) | `Public Domain` | — | Free open satellite and climate observation datasets maintained by NASA. | Free public US Government scientific data. |
 | [Our World in Data](https://ourworldindata.org) | `Open Source` | OSS | Open-access global datasets and interactive charts on energy, health, climate, and poverty. | All charts, data, and code freely downloadable under CC BY 4.0. |
 
-#### Open-Access Journals (1)
+#### Open-Access Journals (2)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
 | [DOAJ (Open Access Journals)](https://doaj.org) | `Completely Free` | OSS | Community-curated index of 20,000+ peer-reviewed open-access scientific journals. | 100% free public index & API. |
+| [PubMed Central](https://pmc.ncbi.nlm.nih.gov) | `Completely Free` | — | Free full-text archive of millions of biomedical and life-sciences journal articles. | 100% free public archive maintained by NIH/NLM. |
 
-#### Scientific Computing (2)
+#### Scientific Computing (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [JupyterLab](https://jupyter.org) | `Open Source` | OSS | Open-source interactive computing environment for Python, R, Julia, and data analysis. | 100% free BSD-3-Clause local & self-hosted notebook environment. |
 | [GNU Octave](https://octave.org) | `Open Source` | OSS | Free open-source scientific programming language largely compatible with MATLAB scripts. | 100% free GPL-3.0 desktop software. |
+| [JupyterLab](https://jupyter.org) | `Open Source` | OSS | Open-source interactive computing environment for Python, R, Julia, and data analysis. | 100% free BSD-3-Clause local & self-hosted notebook environment. |
+| [RStudio Desktop](https://posit.co/download/rstudio-desktop/) | `Open Source` | OSS | Free open-source IDE for R statistical computing, plots, and reproducible reports. | AGPL-3.0 desktop edition is completely free. |
+| [SymPy](https://www.sympy.org) | `Open Source` | OSS | Open-source Python library for symbolic mathematics, calculus, and algebra. | 100% free BSD-3-Clause library. |
 
 </details>
 
 <a id="self-hosted-os"></a>
 <details>
-<summary><strong>OS, Networking &amp; Self-Hosted</strong> — 7 resources across 3 subcategories (<a href="./docs/catalog/self-hosted-os.md">standalone index</a>)</summary>
+<summary><strong>OS, Networking &amp; Self-Hosted</strong> — 12 resources across 3 subcategories (<a href="./docs/catalog/self-hosted-os.md">standalone index</a>)</summary>
 
 Free Linux & BSD operating systems, home-server suites, networking tools, VPN meshes, and self-hosted cloud replacements.
 
-#### Operating Systems (3)
+#### Operating Systems (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Linux Mint](https://linuxmint.com) | `Open Source` | OSS | Friendly, fast, ad-free open-source desktop operating system ideal for everyday users. | 100% free forever with zero forced accounts or ads. |
 | [Fedora Linux](https://fedoraproject.org) | `Open Source` | OSS | Polished, cutting-edge community Linux distribution favored by developers and creators. | 100% free community-governed Linux OS. |
+| [Linux Mint](https://linuxmint.com) | `Open Source` | OSS | Friendly, fast, ad-free open-source desktop operating system ideal for everyday users. | 100% free forever with zero forced accounts or ads. |
 | [Proxmox VE](https://www.proxmox.com/en/proxmox-virtual-environment) | `Open Source` | OSS | Open-source virtualization platform for managing KVM virtual machines and LXC containers. | Core hypervisor is free AGPL-3.0; optional enterprise support subscription. |
+| [Ventoy](https://www.ventoy.net) | `Open Source` | OSS | Open-source bootable USB creator — just copy ISO files onto the drive without reformatting. | 100% free GPL-3.0 utility. |
 
-#### Networking & Tunnels (2)
+#### Networking & Tunnels (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
-| [Tailscale](https://tailscale.com) | `Free Tier` | OSS | Zero-config private mesh VPN built on WireGuard to connect your devices securely. | Personal Free plan includes up to 3 users and 100 devices (no credit card required). |
 | [Pi-hole](https://pi-hole.net) | `Open Source` | OSS | Network-wide open-source DNS ad and tracker blocker for every device on your Wi-Fi. | 100% free EUPL-1.2 self-hosted software. |
+| [Tailscale](https://tailscale.com) | `Free Tier` | OSS | Zero-config private mesh VPN built on WireGuard to connect your devices securely. | Personal Free plan includes up to 3 users and 100 devices (no credit card required). |
+| [WireGuard](https://www.wireguard.com) | `Open Source` | OSS | Modern, audited, extremely fast open-source VPN protocol built into the Linux kernel. | 100% free open-source protocol & clients. |
+| [Wireshark](https://www.wireshark.org) | `Open Source` | OSS | Industry-standard open-source network protocol analyzer for troubleshooting packets. | 100% free GPL-2.0 desktop packet inspector. |
 
-#### Self-Hosted Suites (2)
+#### Self-Hosted Suites (4)
 
 | Resource | Pricing | OSS | Description | Free Limits |
 | :--- | :--- | :---: | :--- | :--- |
+| [Home Assistant](https://www.home-assistant.io) | `Open Source` | OSS | Open-source local smart-home automation platform putting privacy and control first. | Free Apache-2.0 self-hosted automation core. |
 | [Immich](https://immich.app) | `Open Source` | OSS | High-performance self-hosted photo and video backup app designed to rival Google Photos. | Free AGPL-3.0 self-hosted mobile & web suite; optional supporter key. |
+| [Jellyfin](https://jellyfin.org) | `Open Source` | OSS | Volunteer-built open-source media server with zero subscriptions, paywalls, or tracking. | 100% free GPL-2.0 self-hosted media server. |
 | [Nextcloud](https://nextcloud.com) | `Open Source` | OSS | Open-source self-hosted productivity platform replacing Google Drive, Calendar, and Docs. | 100% free AGPL-3.0 software; limited only by your own disk storage. |
+
+</details>
+
+<a id="writing-publishing"></a>
+<details>
+<summary><strong>Writing &amp; Publishing</strong> — 7 resources across 3 subcategories (<a href="./docs/catalog/writing-publishing.md">standalone index</a>)</summary>
+
+Free writing editors, grammar checkers, Markdown publishers, static blogs, zines, and independent publishing tools.
+
+#### Writing Editors (2)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [FocusWriter](https://gottcode.org/focuswriter/) | `Open Source` | OSS | Simple, distraction-free fullscreen writing environment with goals and timers. | 100% free GPL-3.0 offline writing app. |
+| [Zettlr](https://www.zettlr.com) | `Open Source` | OSS | Open-source academic and long-form Markdown editor with BibTeX citations. | Free GPL-3.0 desktop editor with zero limits. |
+
+#### Grammar & Proofreading (2)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [Hemingway Editor](https://hemingwayapp.com) | `Freemium` | — | Highlights dense sentences, passive voice, and adverbs directly in your browser. | Online browser editor is free; desktop & AI features are paid. |
+| [LanguageTool](https://languagetool.org) | `Open Source` | OSS | Open-source multilingual grammar, spelling, and style checker with browser add-ons. | Free web/extension tier (character cap per check) and free self-hosted server. |
+
+#### Publishing Platforms (3)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [Bear Blog](https://bearblog.dev) | `Freemium` | — | Tiny, ad-free, JS-free Markdown blogging platform built for fast independent writing. | Generous free tier for custom-clean Markdown blogs; optional paid upgrades. |
+| [Ghost](https://ghost.org) | `Open Source` | OSS | Independent open-source publishing and newsletter CMS without platform lock-in. | Self-hosted MIT core is free forever; managed Ghost(Pro) hosting is paid. |
+| [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) | `Open Source` | OSS | Turn plain Markdown folders into fast, searchable static documentation websites. | Free MIT-licensed documentation generator for GitHub Pages and anywhere else. |
+
+</details>
+
+<a id="no-code-automation"></a>
+<details>
+<summary><strong>No-Code &amp; Data Tools</strong> — 7 resources across 3 subcategories (<a href="./docs/catalog/no-code-automation.md">standalone index</a>)</summary>
+
+Open-source databases with visual UIs, form builders, dashboards, scrapers, and internal tool builders.
+
+#### Forms & Surveys (2)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [Formbricks](https://formbricks.com) | `Open Source` | OSS | Open-source survey and in-app feedback platform you can self-host free. | Free self-hosted edition and free Cloud Starter quota. |
+| [Tally](https://tally.so) | `Freemium` | — | Simple Notion-style form builder with generous unlimited free forms and responses. | Unlimited forms and submissions free; paid Pro removes Tally badge & adds custom domains. |
+
+#### Dashboards & BI (2)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [Apache Superset](https://superset.apache.org) | `Open Source` | OSS | Enterprise-grade open-source data exploration and visualization platform. | 100% free Apache-2.0 self-hosted platform. |
+| [Metabase](https://www.metabase.com) | `Open Source` | OSS | Friendly open-source BI tool for building interactive charts and SQL dashboards. | Open-source self-hosted edition is completely free. |
+
+#### Visual Databases (3)
+
+| Resource | Pricing | OSS | Description | Free Limits |
+| :--- | :--- | :---: | :--- | :--- |
+| [Baserow](https://baserow.io) | `Open Source` | OSS | Open-source no-code relational database with forms, galleries, and Kanban views. | Unlimited rows self-hosted; generous free Cloud workspace. |
+| [Grist](https://www.getgrist.com) | `Open Source` | OSS | Open-source relational spreadsheet that mixes Excel simplicity with Python formulas. | Free self-hosted core and free hosted personal plan. |
+| [NocoDB](https://nocodb.com) | `Open Source` | OSS | Turn any PostgreSQL, MySQL, or SQLite database into a smart Airtable-style spreadsheet. | Free AGPL-3.0 self-hosted edition and free Cloud tier. |
 
 </details>
 
@@ -913,9 +1022,9 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [SECURITY.md](./SECURITY.md) for de
 ## FAQ
 
 <details>
-<summary><strong>Where is the web application source code?</strong></summary>
+<summary><strong>How is FREEVERSE maintained?</strong></summary>
 
-This public repository hosts the **open-source FREEVERSE resource catalog, canonical taxonomy, generated documentation, branding assets, and contribution workflows**. The hosted website application source code is maintained separately in a private repository.
+This directory is maintained openly by curators and community contributors. Every listed resource is linked directly to its official website with clear pricing classifications and documented free-tier limits.
 </details>
 
 <details>
